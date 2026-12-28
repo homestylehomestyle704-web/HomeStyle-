@@ -3,9 +3,9 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#F7F4ED">
-<meta name="description" content="HomeStyle — практичные и красивые товары для дома. Заказ через WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F8F6F4">
+<meta name="description" content="HomeStyle — красивые и полезные товары для дома. Заказ через WhatsApp.">
 <title>HomeStyle — уют начинается дома</title>
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YLJ9ZJFF5"></script>
@@ -16,546 +16,415 @@ gtag('js',new Date());
 gtag('config','G-2YLJ9ZJFF5');
 </script>
 
-<style>/* COMPACT HOMESTYLE DESIGN */
-.top{
-  padding:9px max(3vw,14px);
-}
-
-.logo{font-size:23px}
-
-.hero{
-  min-height:350px;
-  padding:32px max(4vw,18px);
-  background:
-    linear-gradient(90deg,#F7F5F2 0%,#F7F5F2EE 48%,#F7F5F250 100%),
-    url('assets/eiffel-lamp.webp') center 48%/cover;
-}
-
-.hero h1{
-  font-size:clamp(34px,5vw,54px);
-  margin:10px 0;
-}
-
-.hero p{
-  font-size:15px;
-  line-height:1.45;
-  margin:8px 0;
-}
-
-.primary{
-  margin-top:8px;
-  padding:12px 21px;
-}
-
-.trust{
-  gap:10px;
-  margin-top:15px;
-}
-
-.promo{
-  margin:17px 0 0;
-  padding:12px 15px;
-  gap:10px;
-  border-radius:12px;
-}
-
-.promo-icon{font-size:24px}
-.promo strong{font-size:17px}
-.promo p{font-size:12px}
-.promo-side{font-size:11px}
-
-main{
-  padding:28px 18px;
-}
-
-.section-head{margin-bottom:17px}
-.section-head h2{font-size:30px}
-.section-head p{font-size:13px;margin-top:5px}
-
-.category-section{
-  margin:20px 0 25px;
-}
-
-.category-title{
-  font-size:21px;
-  margin-bottom:11px;
-}
-
-.products{
-  gap:13px;
-}
-
-.photo{height:215px}
-
-.product{
-  border-radius:13px;
-}
-
-.product-body{padding:12px}
-
-.product h3{
-  font-size:16px;
-  margin-bottom:5px;
-}
-
-.desc{
-  font-size:12px;
-  line-height:1.4;
-  min-height:34px;
-}
-
-.price{
-  font-size:19px;
-  gap:7px;
-  margin:10px 0;
-}
-
-.old-price{font-size:12px}
-
-.actions{gap:6px}
-.add{padding:9px 5px;font-size:12px}
-.quick{padding:0 8px;font-size:12px}
-
-.how{
-  margin-top:28px;
-  padding:19px;
-  gap:13px;
-  border-radius:14px;
-}
-
-.step strong{margin:7px 0 4px}
-.step p{font-size:12px}
-
-footer{
-  padding:23px 18px;
-  gap:12px;
-}
-
-@media(max-width:700px){
-  .hero{
-    min-height:320px;
-    padding:25px 17px;
-  }
-
-  .hero h1{font-size:36px}
-  .hero p{font-size:14px}
-
-  .products{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:10px;
-  }
-
-  .photo{height:165px}
-  .product-body{padding:10px}
-  .product h3{font-size:14px}
-  .desc{font-size:11px;min-height:32px}
-  .price{font-size:17px;gap:5px}
-  .old-price{font-size:11px}
-  .add,.quick{font-size:11px;padding:9px 5px}
-
-  .promo{padding:11px}
-  .promo-side{
-    width:auto;
-    margin-left:0;
-    text-align:left;
-  }
-
-  .how{
-    grid-template-columns:1fr;
-    padding:16px;
-  }
-
-  main{padding:23px 12px}
-}
-
-@media(max-width:390px){
-  .products{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .photo{height:145px}
-  .nav{gap:5px}
-}
-
+<style>
 :root{
---bg:#F7F4ED;
---panel:#fff;
---gold:#B58A4B;
---gold2:#9A7138;
---muted:#756F66;
---line:#E8E0D3;
---text:#29251F;
---red:#D62828;
+  --bg:#F8F6F4;
+  --white:#FFFFFF;
+  --burgundy:#762F45;
+  --burgundy-dark:#5E2437;
+  --teal:#65B9B0;
+  --teal-dark:#347F79;
+  --text:#392F32;
+  --muted:#81777A;
+  --line:#EAE2E3;
+  --red:#D62828;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{
-margin:0;
-background:var(--bg);
-color:var(--text);
-font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
 }
 button,a{font:inherit}
 button{cursor:pointer}
-
 .top{
-position:sticky;top:0;z-index:10;
-display:flex;justify-content:space-between;
-align-items:center;gap:14px;
-padding:15px max(5vw,18px);
-background:#fffffff2;
-backdrop-filter:blur(14px);
-border-bottom:1px solid var(--line)
+  position:sticky;top:0;z-index:20;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:12px;padding:10px max(4vw,15px);
+  background:#FFFFFFF2;backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--line);
 }
 .logo{
-font-size:26px;font-weight:850;
-letter-spacing:-1px;color:var(--text);
-text-decoration:none
+  color:var(--text);font-size:25px;font-weight:900;
+  letter-spacing:-1.2px;text-decoration:none;
 }
-.logo span{color:var(--gold)}
-.nav{display:flex;align-items:center;gap:12px}
+.logo span{color:var(--burgundy)}
+.nav{display:flex;align-items:center;gap:9px}
 .lang{
-display:flex;gap:3px;padding:4px;
-border:1px solid var(--line);border-radius:30px
+  display:flex;gap:3px;padding:3px;
+  background:#F7F3F3;border:1px solid var(--line);
+  border-radius:30px;
 }
 .lang button{
-border:0;background:transparent;color:#514B42;
-padding:7px 10px;border-radius:22px;font-size:12px
+  border:0;background:transparent;color:var(--muted);
+  padding:7px 9px;border-radius:22px;font-size:11px;font-weight:750;
 }
-.lang button.active{
-background:var(--gold);color:#17110a;font-weight:800
-}
+.lang button.active{background:var(--burgundy);color:white}
 .cart-btn{
-background:#fff;border:1px solid #D9C9AE;
-color:var(--text);border-radius:30px;padding:10px 15px
+  border:1px solid #E5D5DA;background:white;
+  border-radius:25px;padding:9px 12px;color:var(--text);
+  font-size:13px;font-weight:700;
 }
-.cart-btn b{color:var(--gold2)}
+.cart-btn b{color:var(--burgundy)}
 
 .hero{
-min-height:470px;
-display:flex;align-items:center;
-padding:70px max(6vw,22px);
-background:
-linear-gradient(90deg,#F7F4ED 0%,#F7F4EDEB 42%,#F7F4ED30 100%),
-url('assets/eiffel-lamp.webp') center 48%/cover
+  position:relative;overflow:hidden;
+  min-height:365px;display:flex;align-items:center;
+  padding:35px max(5vw,20px);
+  background:
+    linear-gradient(90deg,#F8F6F4 0%,#F8F6F4F5 43%,#F8F6F470 100%),
+    url('assets/Eiffel-lamp.PNG') center 48%/cover;
 }
-.hero-inner{max-width:610px}
+.hero-inner{max-width:590px;position:relative;z-index:1}
 .eyebrow{
-color:var(--gold2);font-size:12px;
-font-weight:800;letter-spacing:3px;
-text-transform:uppercase
+  color:var(--teal-dark);font-size:11px;font-weight:850;
+  letter-spacing:2px;text-transform:uppercase;
 }
 .hero h1{
-font-size:clamp(40px,6vw,68px);
-line-height:1.02;letter-spacing:-2px;
-margin:18px 0
+  color:var(--burgundy);font-size:clamp(36px,5.5vw,60px);
+  line-height:1.04;letter-spacing:-2px;margin:12px 0;
 }
 .hero p{
-max-width:470px;color:#514B42;
-font-size:17px;line-height:1.65
+  max-width:440px;color:#62585B;
+  font-size:15px;line-height:1.55;margin:8px 0;
 }
 .primary{
-display:inline-block;margin-top:15px;
-padding:14px 23px;border-radius:30px;
-background:linear-gradient(135deg,var(--gold2),var(--gold));
-color:#17110a;text-decoration:none;font-weight:850
+  display:inline-block;margin-top:12px;padding:13px 22px;
+  background:var(--burgundy);color:white;text-decoration:none;
+  border-radius:11px;font-weight:800;font-size:14px;
+  box-shadow:0 6px 17px #762F4526;
+  transition:.2s;
 }
+.primary:hover{background:var(--burgundy-dark);transform:translateY(-2px)}
 .trust{
-display:flex;flex-wrap:wrap;gap:18px;
-margin-top:30px;color:#514B42;font-size:13px
+  display:flex;flex-wrap:wrap;gap:13px;
+  margin-top:20px;color:#62585B;font-size:12px;
+}
+.trust span span{color:var(--teal-dark);font-weight:700}
+
+.promo{
+  max-width:850px;margin:0 auto;padding:13px 18px;
+  display:flex;align-items:center;gap:12px;
+  background:#EFF8F6;border:1px solid #D2E9E5;
+  border-radius:14px;
+}
+.promo-icon{font-size:25px}
+.promo strong{display:block;color:var(--burgundy);font-size:17px}
+.promo p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.promo-side{
+  margin-left:auto;color:var(--teal-dark);
+  font-size:12px;font-weight:700;text-align:right;
 }
 
-main{max-width:1320px;margin:auto;padding:55px 22px}
-.section-head{margin-bottom:26px}
+main{max-width:1250px;margin:auto;padding:28px 20px}
+.section-head{margin-bottom:17px}
 .section-head h2{
-font-size:clamp(29px,4vw,42px);
-letter-spacing:-1px;margin:0
+  margin:0;color:var(--burgundy);
+  font-size:clamp(27px,4vw,36px);letter-spacing:-1px;
 }
-.section-head p{color:var(--muted);margin:8px 0 0}
-.category-section{margin:30px 0 42px}
-.promo{
-margin:28px 0 34px;padding:17px 21px;
-border:1px solid #E5D6BC;border-radius:16px;
-background:#FFF;display:flex;align-items:center;gap:15px
-}
-.promo-icon{font-size:30px}
-.promo strong{
-display:block;color:var(--gold2);font-size:21px
-}
-.promo p{margin:3px 0 0;color:#655D52;font-size:14px}
-.promo-side{
-margin-left:auto;color:var(--gold2);
-font-size:13px;text-align:right
-}
+.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.category-section{margin:22px 0 28px}
 .category-title{
-font-size:25px;margin:0 0 17px;
-color:var(--gold2);letter-spacing:-.4px
+  color:var(--burgundy);font-size:21px;
+  margin:0 0 12px;letter-spacing:-.4px;
 }
 .products{
-display:grid;
-grid-template-columns:repeat(4,minmax(0,1fr));
-gap:19px
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:14px;
 }
 .product{
-background:#FFFFFF;border:1px solid var(--line);
-border-radius:18px;overflow:hidden;
-display:flex;flex-direction:column;
-box-shadow:0 8px 24px #6B5B4314;
-transition:transform .2s,border-color .2s
+  background:white;border:1px solid var(--line);
+  border-radius:15px;overflow:hidden;
+  display:flex;flex-direction:column;min-width:0;
+  box-shadow:0 5px 18px #56343A0A;
+  transition:transform .2s,box-shadow .2s;
 }
-.product:hover{transform:translateY(-4px);border-color:#8d7046}
+.product:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 24px #56343A15;
+}
 .photo{
-height:260px;background:#171411;
-position:relative;overflow:hidden
+  height:225px;position:relative;overflow:hidden;
+  background:#F1EFED;
 }
 .photo img{
-width:100%;height:100%;
-object-fit:contain;display:block;
-transition:transform .25s
+  display:block;width:100%;height:100%;
+  object-fit:contain;padding:7px;
+  transition:transform .25s;
 }
-.product:hover .photo img{transform:scale(1.035)}
+.product:hover .photo img{transform:scale(1.04)}
 .tag{
-position:absolute;top:12px;left:12px;
-background:#B58A4B;color:#fff;
-border-radius:20px;padding:6px 10px;
-font-size:11px;font-weight:850;z-index:2
+  position:absolute;top:10px;left:10px;z-index:2;
+  padding:6px 9px;border-radius:20px;
+  background:var(--teal);color:#17433E;
+  font-size:10px;font-weight:850;
 }
+.image-fallback{
+  display:none;position:absolute;inset:0;
+  align-items:center;justify-content:center;
+  flex-direction:column;gap:8px;
+  color:var(--teal-dark);font-size:13px;font-weight:700;
+}
+.image-fallback span{font-size:32px}
 .product-body{
-padding:17px;display:flex;
-flex-direction:column;flex:1
+  padding:13px;display:flex;flex-direction:column;flex:1;
 }
-.product h3{font-size:18px;margin:0 0 8px;line-height:1.3}
+.product h3{
+  margin:0 0 6px;font-size:16px;line-height:1.3;
+  color:var(--text);
+}
 .desc{
-font-size:13px;line-height:1.5;
-color:var(--muted);min-height:40px
+  color:var(--muted);font-size:12px;line-height:1.45;
+  min-height:35px;
 }
 .price{
-font-size:22px;font-weight:850;
-color:var(--text);margin:15px 0;
-display:flex;align-items:center;gap:10px;flex-wrap:wrap
+  display:flex;align-items:center;flex-wrap:wrap;gap:7px;
+  margin:11px 0;font-size:20px;font-weight:900;
+  color:var(--burgundy);
 }
 .old-price{
-font-size:14px;font-weight:650;
-color:var(--red);
-text-decoration:line-through;
-text-decoration-color:var(--red);
-text-decoration-thickness:2px
+  color:var(--red);font-size:12px;font-weight:650;
+  text-decoration:line-through;text-decoration-thickness:2px;
 }
-.price.pending{font-size:15px;font-weight:650;color:#c6b9a4}
-.actions{display:flex;gap:8px;margin-top:auto}
+.actions{display:flex;gap:6px;margin-top:auto}
 .add{
-flex:1;border:0;border-radius:10px;
-padding:11px 8px;background:var(--gold);
-color:#fff;font-weight:850
+  flex:1;min-width:0;border:0;border-radius:9px;
+  background:var(--burgundy);color:white;
+  padding:10px 5px;font-size:12px;font-weight:800;
 }
-.add:hover{background:var(--gold2)}
+.add:hover{background:var(--burgundy-dark)}
 .quick{
-border:1px solid #665239;background:transparent;
-color:var(--gold2);border-radius:10px;padding:0 12px
+  border:1px solid var(--teal-dark);border-radius:9px;
+  background:#F0F8F6;color:var(--teal-dark);
+  padding:0 9px;font-size:12px;font-weight:750;
 }
+.quick:hover{background:#DDF0EC}
+
 .how{
-margin-top:48px;padding:28px;background:#FFFFFF;
-border:1px solid var(--line);border-radius:18px;
-display:grid;grid-template-columns:repeat(3,1fr);gap:20px
+  margin-top:32px;padding:20px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
+  background:white;border:1px solid var(--line);border-radius:15px;
 }
 .num{
-width:34px;height:34px;border-radius:50%;
-display:grid;place-items:center;
-background:var(--gold);color:#17110a;font-weight:900
+  width:32px;height:32px;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--teal);color:#17433E;font-weight:900;
 }
-.step strong{display:block;margin:11px 0 5px}
-.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.step strong{display:block;margin:8px 0 4px;color:var(--burgundy)}
+.step p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}
 
 footer{
-padding:35px max(5vw,22px);background:#FFFFFF;
-border-top:1px solid var(--line);
-display:flex;justify-content:space-between;
-align-items:center;gap:20px;flex-wrap:wrap
+  padding:23px max(4vw,18px);background:white;
+  border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;flex-wrap:wrap;
 }
-.footnote{font-size:12px;color:var(--muted);margin-top:6px}
-.wa{color:var(--gold2);text-decoration:none;font-weight:750}
+.footnote{font-size:11px;color:var(--muted);margin-top:5px}
+.wa{color:var(--burgundy);font-weight:800;text-decoration:none}
 
 .overlay{
-position:fixed;inset:0;z-index:30;
-background:#000b;display:none
+  position:fixed;inset:0;z-index:40;
+  background:#392F3280;display:none;
 }
 .overlay.show{display:block}
 .drawer{
-position:absolute;right:0;top:0;height:100%;
-width:min(460px,100%);overflow:auto;
-background:#FFFFFF;padding:23px;
-border-left:1px solid var(--line)
+  position:absolute;right:0;top:0;height:100%;
+  width:min(440px,100%);overflow:auto;
+  background:white;padding:20px;
 }
-.drawer-head{
-display:flex;justify-content:space-between;align-items:center
-}
-.drawer-head h2{margin:0}
+.drawer-head{display:flex;justify-content:space-between;align-items:center}
+.drawer-head h2{margin:0;color:var(--burgundy)}
 .close{
-width:38px;height:38px;border:1px solid var(--line);
-border-radius:50%;background:#F7F4ED;
-color:#29251F;font-size:22px
+  width:36px;height:36px;border:1px solid var(--line);
+  border-radius:50%;background:#F8F6F4;
+  color:var(--burgundy);font-size:22px;
 }
-.cart-items{margin:20px 0}
+.cart-items{margin:15px 0}
 .cart-item{
-display:grid;grid-template-columns:66px 1fr auto;
-gap:11px;align-items:center;padding:13px 0;
-border-bottom:1px solid var(--line)
+  display:grid;grid-template-columns:60px 1fr auto;
+  gap:10px;align-items:center;padding:12px 0;
+  border-bottom:1px solid var(--line);
 }
 .cart-item img{
-width:66px;height:66px;object-fit:contain;
-background:#171411;border-radius:9px
+  width:60px;height:60px;object-fit:contain;
+  background:#F1EFED;border-radius:9px;
 }
-.cart-item small{display:block;color:var(--muted);margin-top:5px}
-.qty{display:flex;align-items:center;gap:9px;margin-top:7px}
+.cart-item small{display:block;color:var(--muted);margin-top:4px}
+.qty{display:flex;align-items:center;gap:8px;margin-top:6px}
 .qty button{
-width:25px;height:25px;border:1px solid var(--line);
-border-radius:7px;background:#F7F4ED;color:#29251F
+  width:25px;height:25px;border:1px solid var(--line);
+  border-radius:7px;background:#F8F6F4;color:var(--burgundy);
 }
-.remove{border:0;background:transparent;color:#e59a8d;font-size:12px}
+.remove{border:0;background:transparent;color:var(--red);font-size:11px}
+.discount-line{
+  display:flex;justify-content:space-between;
+  padding:11px 0;color:var(--teal-dark);font-size:13px;
+}
 .total{
-display:flex;justify-content:space-between;
-padding:16px 0;border-top:1px solid var(--line);
-font-size:19px;font-weight:850
+  display:flex;justify-content:space-between;
+  padding:14px 0;border-top:1px solid var(--line);
+  font-size:18px;font-weight:900;
 }
+.total strong{color:var(--burgundy)}
 .checkout{
-width:100%;padding:14px;border:0;
-border-radius:11px;background:#18864b;
-color:white;font-weight:850
+  width:100%;padding:13px;border:0;border-radius:10px;
+  background:var(--burgundy);color:white;font-weight:850;
 }
-.hint{font-size:12px;line-height:1.5;color:var(--muted)}
-.empty{text-align:center;padding:35px 10px;color:var(--muted)}
+.checkout:hover{background:var(--burgundy-dark)}
+.hint{font-size:11px;line-height:1.5;color:var(--muted)}
+.empty{text-align:center;padding:30px 10px;color:var(--muted)}
 
 @media(max-width:1000px){
-.products{grid-template-columns:repeat(3,minmax(0,1fr))}
-.photo{height:240px}
+  .products{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .photo{height:210px}
 }
 @media(max-width:700px){
-.promo{align-items:flex-start;flex-wrap:wrap}
-.promo-side{width:100%;margin-left:45px;text-align:left}
-.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.photo{height:210px}
-.product-body{padding:13px}
-.product h3{font-size:16px}
-.desc{font-size:12px}
-.hero{min-height:430px;background-position:60% center}
-.how{grid-template-columns:1fr}
-.top{padding:12px 13px}
-.logo{font-size:22px}
-.lang button{padding:7px 7px;font-size:11px}
-.cart-btn{padding:9px 10px}
+  .top{padding:9px 11px}
+  .logo{font-size:22px}
+  .nav{gap:5px}
+  .lang button{padding:7px 7px;font-size:10px}
+  .cart-btn{padding:8px 9px;font-size:11px}
+  .hero{min-height:320px;padding:25px 17px;background-position:60% center}
+  .hero h1{font-size:36px}
+  .hero p{font-size:14px}
+  .trust{gap:9px;margin-top:14px;font-size:11px}
+  .promo{margin:0 12px;padding:11px;gap:9px}
+  .promo strong{font-size:16px}
+  .promo p{font-size:11px}
+  .promo-side{font-size:10px}
+  main{padding:23px 12px}
+  .category-section{margin:19px 0 23px}
+  .category-title{font-size:19px}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .photo{height:165px}
+  .product{border-radius:12px}
+  .product-body{padding:10px}
+  .product h3{font-size:14px}
+  .desc{font-size:11px;min-height:32px}
+  .price{font-size:17px;gap:5px;margin:9px 0}
+  .old-price{font-size:10px}
+  .add,.quick{font-size:10px;padding:9px 4px}
+  .quick{padding-left:6px;padding-right:6px}
+  .how{grid-template-columns:1fr;padding:15px;gap:13px}
+  footer{padding:20px 15px}
 }
-@media(max-width:390px){
-.products{grid-template-columns:1fr}
-.photo{height:270px}
-.nav{gap:6px}
+@media(max-width:360px){
+  .photo{height:145px}
+  .product-body{padding:8px}
+  .product h3{font-size:13px}
+  .add,.quick{font-size:9px}
 }
 </style>
 </head>
 
 <body>
 <header class="top">
-<a class="logo" href="#">Home<span>Style</span></a>
-<div class="nav">
-<div class="lang" aria-label="Language">
-<button class="active" data-lang="ru">RU</button>
-<button data-lang="kk">ҚАЗ</button>
-<button data-lang="en">EN</button>
-</div>
-<button class="cart-btn" id="openCart">
-🛒 <span data-t="cart">Корзина</span> <b id="cartCount">0</b>
-</button>
-</div>
+  <a class="logo" href="#">Home<span>Style</span></a>
+  <div class="nav">
+    <div class="lang" aria-label="Language">
+      <button class="active" data-lang="ru">RU</button>
+      <button data-lang="kk">ҚАЗ</button>
+      <button data-lang="en">EN</button>
+    </div>
+    <button class="cart-btn" id="openCart">
+      🛒 <span data-t="cart">Корзина</span> <b id="cartCount">0</b>
+    </button>
+  </div>
 </header>
 
 <section class="hero">
-<div class="hero-inner">
-<div class="eyebrow" data-t="eyebrow">Маленькие детали — большой уют</div>
-<h1 data-t="heroTitle">Уют начинается<br>с HomeStyle</h1>
-<p data-t="heroText">Практичные и красивые товары для дома, которые делают каждый день комфортнее.</p>
-<a class="primary" href="#products" data-t="shop">Смотреть товары →</a>
-<div class="trust">
-<span>✦ <span data-t="trust1">Подборка для дома</span></span>
-<span>✓ <span data-t="trust2">Заказ через WhatsApp</span></span>
-<span>♡ <span data-t="trust3">С заботой о деталях</span></span>
-</div>
-<div class="promo">
-<span class="promo-icon">🎁</span>
-<div>
-<strong data-t="promoTitle">Скидка 1 000 ₸</strong>
-<p data-t="promoText">при покупке от 3 товаров</p>
-</div>
-<span class="promo-side" data-t="promoSide">Больше товаров — больше выгоды</span>
-</div>
-</div>
+  <div class="hero-inner">
+    <div class="eyebrow" data-t="eyebrow">Маленькие детали — большой уют</div>
+    <h1 data-t="heroTitle">Уют начинается<br>с HomeStyle</h1>
+    <p data-t="heroText">Практичные и красивые товары для дома, которые делают каждый день комфортнее.</p>
+    <a class="primary" href="#products" data-t="shop">Смотреть товары →</a>
+    <div class="trust">
+      <span>✦ <span data-t="trust1">Подборка для дома</span></span>
+      <span>✓ <span data-t="trust2">Заказ через WhatsApp</span></span>
+      <span>♡ <span data-t="trust3">С заботой о деталях</span></span>
+    </div>
+  </div>
 </section>
+
+<div class="promo">
+  <span class="promo-icon">🎁</span>
+  <div>
+    <strong data-t="promoTitle">Скидка 1 000 ₸</strong>
+    <p data-t="promoText">при покупке от 3 товаров</p>
+  </div>
+  <span class="promo-side" data-t="promoSide">Больше товаров — больше выгоды</span>
+</div>
 
 <main>
-<div class="section-head" id="products">
-<h2 data-t="productsTitle">Наши товары</h2>
-<p data-t="productsSub">Выберите то, что сделает ваш дом уютнее</p>
-</div>
+  <div class="section-head" id="products">
+    <h2 data-t="productsTitle">Наши товары</h2>
+    <p data-t="productsSub">Выберите то, что сделает ваш дом уютнее</p>
+  </div>
 
-<section class="category-section">
-<h3 class="category-title" data-t="catClothes">Для одежды</h3>
-<section class="products" id="clothesGrid"></section>
-</section>
+  <section class="category-section">
+    <h3 class="category-title" data-t="catClothes">Для одежды</h3>
+    <section class="products" id="clothesGrid"></section>
+  </section>
 
-<section class="category-section">
-<h3 class="category-title" data-t="catKitchen">Для кухни</h3>
-<section class="products" id="kitchenGrid"></section>
-</section>
+  <section class="category-section">
+    <h3 class="category-title" data-t="catKitchen">Для кухни</h3>
+    <section class="products" id="kitchenGrid"></section>
+  </section>
 
-<section class="category-section">
-<h3 class="category-title" data-t="catPersonal">Для личного использования и уюта</h3>
-<section class="products" id="personalGrid"></section>
-</section>
+  <section class="category-section">
+    <h3 class="category-title" data-t="catPersonal">Для личного использования и уюта</h3>
+    <section class="products" id="personalGrid"></section>
+  </section>
 
-<section class="how">
-<div class="step">
-<div class="num">1</div>
-<strong data-t="s1t">Добавьте товары</strong>
-<p data-t="s1d">Соберите нужные товары в корзине.</p>
-</div>
-<div class="step">
-<div class="num">2</div>
-<strong data-t="s2t">Отправьте заказ</strong>
-<p data-t="s2d">Мы откроем WhatsApp с готовым сообщением о заказе.</p>
-</div>
-<div class="step">
-<div class="num">3</div>
-<strong data-t="s3t">Подтвердите и оплатите</strong>
-<p data-t="s3d">Согласуйте наличие и реквизиты для перевода с продавцом.</p>
-</div>
-</section>
+  <section class="how">
+    <div class="step">
+      <div class="num">1</div>
+      <strong data-t="s1t">Добавьте товары</strong>
+      <p data-t="s1d">Соберите нужные товары в корзине.</p>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <strong data-t="s2t">Отправьте заказ</strong>
+      <p data-t="s2d">Мы откроем WhatsApp с готовым сообщением о заказе.</p>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <strong data-t="s3t">Подтвердите и оплатите</strong>
+      <p data-t="s3d">Согласуйте наличие и реквизиты для перевода с продавцом.</p>
+    </div>
+  </section>
 </main>
 
 <footer>
-<div>
-<strong>HomeStyle</strong>
-<div class="footnote" data-t="footer">Товары для уюта и комфорта</div>
-</div>
-<div>
-<div data-t="contact">Заказы и вопросы:</div>
-<a class="wa" href="https://wa.me/77005551221" target="_blank">WhatsApp</a>
-<div class="footnote" data-t="payment">Оплата: перевод на Kaspi по согласованию в WhatsApp</div>
-</div>
+  <div>
+    <strong>HomeStyle</strong>
+    <div class="footnote" data-t="footer">Товары для уюта и комфорта</div>
+  </div>
+  <div>
+    <div data-t="contact">Заказы и вопросы:</div>
+    <a class="wa" href="https://wa.me/77005551221" target="_blank" rel="noopener">WhatsApp</a>
+    <div class="footnote" data-t="payment">Оплата: перевод на Kaspi по согласованию в WhatsApp</div>
+  </div>
 </footer>
 
 <div class="overlay" id="overlay">
-<div class="drawer">
-<div class="drawer-head">
-<h2 data-t="cartTitle">Ваша корзина</h2>
-<button class="close" id="closeCart">×</button>
-</div>
-<div class="cart-items" id="cartItems"></div>
-<div class="discount-line" id="discountLine">
-<span data-t="discount">Скидка за 3 товара</span>
-<strong>−1 000 ₸</strong>
-</div>
-<div class="total">
-<span data-t="total">Итого</span>
-<strong id="totalPrice">0 ₸</strong>
-</div>
-<button class="checkout" id="checkout" data-t="checkout">Отправить заказ в WhatsApp</button>
-<p class="hint" data-t="hint">Заказ ещё не оплачен. Продавец подтвердит наличие и итоговую сумму. Не переводите деньги до подтверждения заказа.</p>
-</div>
+  <div class="drawer">
+    <div class="drawer-head">
+      <h2 data-t="cartTitle">Ваша корзина</h2>
+      <button class="close" id="closeCart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="discount-line" id="discountLine">
+      <span data-t="discount">Скидка за 3 товара</span>
+      <strong>−1 000 ₸</strong>
+    </div>
+    <div class="total">
+      <span data-t="total">Итого</span>
+      <strong id="totalPrice">0 ₸</strong>
+    </div>
+    <button class="checkout" id="checkout" data-t="checkout">Отправить заказ в WhatsApp</button>
+    <p class="hint" data-t="hint">Заказ ещё не оплачен. Продавец подтвердит наличие и итоговую сумму. Не переводите деньги до подтверждения заказа.</p>
+  </div>
 </div>
 
 <script>
@@ -563,360 +432,304 @@ const phone="77005551221";
 
 const products=[
 {
-id:"roller",price:2999,image:"roller.webp",
-tag:{ru:"Для одежды",kk:"Киімге",en:"Clothing care"},
-name:{ru:"Ролик для чистки одежды",kk:"Киім тазалайтын ролик",en:"Lint roller"},
-desc:{ru:"Быстро помогает убрать ворс и пыль с одежды.",kk:"Киімдегі түк пен шаңды тез тазалайды.",en:"Quickly removes lint and dust from clothes."}
+ id:"roller",price:2999,image:"roller.PNG",
+ tag:{ru:"Для одежды",kk:"Киімге",en:"Clothing care"},
+ name:{ru:"Ролик для чистки одежды",kk:"Киім тазалайтын ролик",en:"Lint roller"},
+ desc:{ru:"Быстро помогает убрать ворс и пыль с одежды.",kk:"Киімдегі түк пен шаңды тез тазалайды.",en:"Quickly removes lint and dust from clothes."}
 },
 {
-id:"wrap",price:4999,image:"food-wrap-cutter.jpg",
-tag:{ru:"Для кухни",kk:"Асүйге",en:"For the kitchen"},
-name:{ru:"Диспенсер для пищевой плёнки",kk:"Тағам пленкасына арналған диспенсер",en:"Food wrap cutter"},
-desc:{ru:"Удобное хранение и аккуратное отрезание плёнки.",kk:"Пленканы ыңғайлы сақтап, кесуге көмектеседі.",en:"Convenient storage and cutting for food wrap."}
+ id:"wrap",price:4999,image:"food-wrap-cutter.jpg",
+ tag:{ru:"Для кухни",kk:"Асүйге",en:"For the kitchen"},
+ name:{ru:"Диспенсер для пищевой плёнки",kk:"Тағам пленкасына арналған диспенсер",en:"Food wrap cutter"},
+ desc:{ru:"Удобное хранение и аккуратное отрезание плёнки.",kk:"Пленканы ыңғайлы сақтап, кесуге көмектеседі.",en:"Convenient storage and cutting for food wrap."}
 },
 {
-id:"ferris",price:4999,image:"ferris-wheel-lamp.jpg",
-tag:{ru:"Декоративный свет",kk:"Сәндік жарық",en:"Decor lighting"},
-name:{ru:"Ночник «Колесо обозрения»",kk:"«Айналма дөңгелек» түнгі шамы",en:"Ferris wheel night light"},
-desc:{ru:"Оригинальный ночник для уютной атмосферы.",kk:"Жайлы атмосфераға арналған ерекше шам.",en:"A unique night light for a cozy atmosphere."}
+ id:"ferris",price:4999,image:"ferris-wheel-lamp.jpg",
+ tag:{ru:"Декоративный свет",kk:"Сәндік жарық",en:"Decor lighting"},
+ name:{ru:"Ночник «Колесо обозрения»",kk:"«Айналма дөңгелек» түнгі шамы",en:"Ferris wheel night light"},
+ desc:{ru:"Оригинальный ночник для уютной атмосферы.",kk:"Жайлы атмосфераға арналған ерекше шам.",en:"A unique night light for a cozy atmosphere."}
 },
 {
-id:"love",price:4999,image:"love-heart-lamp.jpg",
-tag:{ru:"Подарок",kk:"Сыйлық",en:"Gift idea"},
-name:{ru:"Ночник в форме сердца",kk:"Жүрек пішінді түнгі шам",en:"Heart-shaped night light"},
-desc:{ru:"Мягкое освещение и приятный декор для комнаты.",kk:"Бөлмеге жұмсақ жарық пен әдемі сән береді.",en:"Soft lighting and lovely room decor."}
+ id:"love",price:4999,image:"love-heart-lamp.jpg",
+ tag:{ru:"Подарок",kk:"Сыйлық",en:"Gift idea"},
+ name:{ru:"Ночник в форме сердца",kk:"Жүрек пішінді түнгі шам",en:"Heart-shaped night light"},
+ desc:{ru:"Мягкое освещение и приятный декор для комнаты.",kk:"Бөлмеге жұмсақ жарық пен әдемі сән береді.",en:"Soft lighting and lovely room decor."}
 },
 {
-id:"brush",price:2999,image:"dish-cleaning-brush.webp",
-tag:{ru:"Для кухни",kk:"Асүйге",en:"For the kitchen"},
-name:{ru:"Щётка для мытья посуды",kk:"Ыдыс жууға арналған щетка",en:"Dish cleaning brush"},
-desc:{ru:"Помогает очищать тарелки и кухонную посуду.",kk:"Тәрелкелер мен асүй ыдыстарын тазалауға көмектеседі.",en:"Helps clean plates and kitchenware."}
+ id:"brush",price:2999,image:"dish-cleaning-brush.PNG",
+ tag:{ru:"Для кухни",kk:"Асүйге",en:"For the kitchen"},
+ name:{ru:"Щётка для мытья посуды",kk:"Ыдыс жууға арналған щетка",en:"Dish cleaning brush"},
+ desc:{ru:"Помогает очищать тарелки и кухонную посуду.",kk:"Тәрелкелер мен асүй ыдыстарын тазалауға көмектеседі.",en:"Helps clean plates and kitchenware."}
 },
 {
-id:"carousel",price:4999,image:"carousel-lamp.webp",
-tag:{ru:"Декоративный свет",kk:"Сәндік жарық",en:"Decor lighting"},
-name:{ru:"3D-ночник «Карусель»",kk:"«Карусель» 3D шамы",en:"Carousel 3D night light"},
-desc:{ru:"Необычный светильник с тёплым свечением.",kk:"Жылы жарығы бар ерекше шам.",en:"A distinctive lamp with a warm glow."}
+ id:"carousel",price:4999,image:"Carousel-lamp.PNG",
+ tag:{ru:"Декоративный свет",kk:"Сәндік жарық",en:"Decor lighting"},
+ name:{ru:"3D-ночник «Карусель»",kk:"«Карусель» 3D шамы",en:"Carousel 3D night light"},
+ desc:{ru:"Необычный светильник с тёплым свечением.",kk:"Жылы жарығы бар ерекше шам.",en:"A distinctive lamp with a warm glow."}
 },
 {
-id:"desk",price:5999,image:"desk-lamp.png",
-tag:{ru:"Для учёбы и работы",kk:"Оқу мен жұмысқа",en:"For work & study"},
-name:{ru:"Настольная LED-лампа",kk:"Үстелге арналған LED шам",en:"LED desk lamp"},
-desc:{ru:"Удобное освещение для рабочего стола и чтения.",kk:"Жұмыс үстелі мен кітап оқуға арналған жарық.",en:"Convenient lighting for your desk and reading."}
+ id:"desk",price:5999,image:"desk-lamp.PNG",
+ tag:{ru:"Для учёбы и работы",kk:"Оқу мен жұмысқа",en:"For work & study"},
+ name:{ru:"Настольная LED-лампа",kk:"Үстелге арналған LED шам",en:"LED desk lamp"},
+ desc:{ru:"Удобное освещение для рабочего стола и чтения.",kk:"Жұмыс үстелі мен кітап оқуға арналған жарық.",en:"Convenient lighting for your desk and reading."}
 },
 {
-id:"eiffel",price:4999,image:"eiffel-lamp.webp",
-tag:{ru:"Хит продаж",kk:"Хит тауар",en:"Bestseller"},
-name:{ru:"Эйфелева башня — ночник",kk:"Эйфель мұнарасы — түнгі шам",en:"Eiffel Tower night light"},
-desc:{ru:"Атмосферный тёплый свет и стильный акцент для комнаты.",kk:"Бөлмеге жылы жарық пен ерекше сән береді.",en:"Warm ambient light and a stylish accent for your room."}
+ id:"eiffel",price:4999,image:"Eiffel-lamp.PNG",
+ tag:{ru:"Хит продаж",kk:"Хит тауар",en:"Bestseller"},
+ name:{ru:"Эйфелева башня — ночник",kk:"Эйфель мұнарасы — түнгі шам",en:"Eiffel Tower night light"},
+ desc:{ru:"Атмосферный тёплый свет и стильный акцент для комнаты.",kk:"Бөлмеге жылы жарық пен ерекше сән береді.",en:"Warm ambient light and a stylish accent for your room."}
 }
 ];
 
 const dict={
 ru:{
-catClothes:"Для одежды",
-catKitchen:"Для кухни",
+catClothes:"Для одежды",catKitchen:"Для кухни",
 catPersonal:"Для личного использования и уюта",
-promoTitle:"Скидка 1 000 ₸",
-promoText:"при покупке от 3 товаров",
-promoSide:"Больше товаров — больше выгоды",
-discount:"Скидка за 3 товара",
-cart:"Корзина",
-eyebrow:"Маленькие детали — большой уют",
+promoTitle:"Скидка 1 000 ₸",promoText:"при покупке от 3 товаров",
+promoSide:"Больше товаров — больше выгоды",discount:"Скидка за 3 товара",
+cart:"Корзина",eyebrow:"Маленькие детали — большой уют",
 heroTitle:"Уют начинается<br>с HomeStyle",
 heroText:"Практичные и красивые товары для дома, которые делают каждый день комфортнее.",
-shop:"Смотреть товары →",
-trust1:"Подборка для дома",
-trust2:"Заказ через WhatsApp",
-trust3:"С заботой о деталях",
-productsTitle:"Наши товары",
-productsSub:"Выберите то, что сделает ваш дом уютнее",
-add:"В корзину",
-quick:"Заказать",
-pending:"Цена уточняется",
-s1t:"Добавьте товары",
-s1d:"Соберите нужные товары в корзине.",
-s2t:"Отправьте заказ",
-s2d:"Мы откроем WhatsApp с готовым сообщением о заказе.",
-s3t:"Подтвердите и оплатите",
-s3d:"Согласуйте наличие и реквизиты для перевода с продавцом.",
-footer:"Товары для уюта и комфорта",
-contact:"Заказы и вопросы:",
+shop:"Смотреть товары →",trust1:"Подборка для дома",
+trust2:"Заказ через WhatsApp",trust3:"С заботой о деталях",
+productsTitle:"Наши товары",productsSub:"Выберите то, что сделает ваш дом уютнее",
+add:"В корзину",quick:"Заказать",
+s1t:"Добавьте товары",s1d:"Соберите нужные товары в корзине.",
+s2t:"Отправьте заказ",s2d:"Мы откроем WhatsApp с готовым сообщением о заказе.",
+s3t:"Подтвердите и оплатите",s3d:"Согласуйте наличие и реквизиты для перевода с продавцом.",
+footer:"Товары для уюта и комфорта",contact:"Заказы и вопросы:",
 payment:"Оплата: перевод на Kaspi по согласованию в WhatsApp",
-cartTitle:"Ваша корзина",
-total:"Итого",
+cartTitle:"Ваша корзина",total:"Итого",
 checkout:"Отправить заказ в WhatsApp",
 hint:"Заказ ещё не оплачен. Продавец подтвердит наличие и итоговую сумму. Не переводите деньги до подтверждения заказа.",
-empty:"В корзине пока пусто.",
-remove:"Удалить",
+empty:"В корзине пока пусто.",remove:"Удалить",
 order:"Здравствуйте! Хочу оформить заказ:",
-unknown:"Цена уточняется",
-qty:"Количество"
+unknown:"Цена уточняется"
 },
 kk:{
-catClothes:"Киімге арналған",
-catKitchen:"Асүйге арналған",
+catClothes:"Киімге арналған",catKitchen:"Асүйге арналған",
 catPersonal:"Жеке пайдалануға және жайлылыққа",
-promoTitle:"1 000 ₸ жеңілдік",
-promoText:"3 тауар сатып алғанда",
-promoSide:"Көбірек тауар — көбірек пайда",
-discount:"3 тауарға жеңілдік",
-cart:"Себет",
-eyebrow:"Кішкентай бөлшектер — үлкен жайлылық",
+promoTitle:"1 000 ₸ жеңілдік",promoText:"3 тауар сатып алғанда",
+promoSide:"Көбірек тауар — көбірек пайда",discount:"3 тауарға жеңілдік",
+cart:"Себет",eyebrow:"Кішкентай бөлшектер — үлкен жайлылық",
 heroTitle:"Жайлылық<br>HomeStyle-тан басталады",
 heroText:"Күнделікті өмірді жайлы ететін үйге арналған әдемі әрі пайдалы тауарлар.",
-shop:"Тауарларды көру →",
-trust1:"Үйге арналған таңдау",
-trust2:"WhatsApp арқылы тапсырыс",
-trust3:"Әр бөлшекке қамқорлық",
+shop:"Тауарларды көру →",trust1:"Үйге арналған таңдау",
+trust2:"WhatsApp арқылы тапсырыс",trust3:"Әр бөлшекке қамқорлық",
 productsTitle:"Біздің тауарлар",
 productsSub:"Үйіңізге жайлылық қосатын тауарды таңдаңыз",
-add:"Себетке қосу",
-quick:"Тапсырыс беру",
-pending:"Бағасы нақтыланады",
-s1t:"Тауарларды қосыңыз",
-s1d:"Қажетті тауарларды себетке жинаңыз.",
-s2t:"Тапсырысты жіберіңіз",
-s2d:"WhatsApp-та дайын тапсырыс хабарламасы ашылады.",
-s3t:"Растаңыз және төлеңіз",
-s3d:"Тауардың бар-жоғын және аударым деректерін сатушымен келісіңіз.",
-footer:"Үйге арналған жайлылық тауарлары",
-contact:"Тапсырыс пен сұрақтар:",
+add:"Себетке қосу",quick:"Тапсырыс беру",
+s1t:"Тауарларды қосыңыз",s1d:"Қажетті тауарларды себетке жинаңыз.",
+s2t:"Тапсырысты жіберіңіз",s2d:"WhatsApp-та дайын тапсырыс хабарламасы ашылады.",
+s3t:"Растаңыз және төлеңіз",s3d:"Тауардың бар-жоғын және аударым деректерін сатушымен келісіңіз.",
+footer:"Үйге арналған жайлылық тауарлары",contact:"Тапсырыс пен сұрақтар:",
 payment:"Төлем: WhatsApp арқылы келісілген Kaspi аударымы",
-cartTitle:"Сіздің себетіңіз",
-total:"Барлығы",
+cartTitle:"Сіздің себетіңіз",total:"Барлығы",
 checkout:"Тапсырысты WhatsApp-қа жіберу",
 hint:"Тапсырыс әлі төленген жоқ. Сатушы тауардың бар-жоғын және жалпы соманы растайды. Растамай тұрып ақша аудармаңыз.",
-empty:"Себет әзірге бос.",
-remove:"Жою",
+empty:"Себет әзірге бос.",remove:"Жою",
 order:"Сәлеметсіз бе! Тапсырыс бергім келеді:",
-unknown:"Бағасы нақтыланады",
-qty:"Саны"
+unknown:"Бағасы нақтыланады"
 },
 en:{
-catClothes:"Clothing care",
-catKitchen:"For the kitchen",
+catClothes:"Clothing care",catKitchen:"For the kitchen",
 catPersonal:"Personal use & comfort",
-promoTitle:"1,000 ₸ discount",
-promoText:"when you buy 3 or more items",
-promoSide:"More items — more savings",
-discount:"3-item discount",
-cart:"Cart",
-eyebrow:"Small details — a cozier home",
+promoTitle:"1,000 ₸ discount",promoText:"when you buy 3 or more items",
+promoSide:"More items — more savings",discount:"3-item discount",
+cart:"Cart",eyebrow:"Small details — a cozier home",
 heroTitle:"Comfort starts<br>with HomeStyle",
 heroText:"Practical, beautiful home essentials that make everyday life more comfortable.",
-shop:"Shop products →",
-trust1:"Thoughtful home picks",
-trust2:"Order via WhatsApp",
-trust3:"Care in every detail",
+shop:"Shop products →",trust1:"Thoughtful home picks",
+trust2:"Order via WhatsApp",trust3:"Care in every detail",
 productsTitle:"Our products",
 productsSub:"Choose something to make your home feel cozier",
-add:"Add to cart",
-quick:"Order now",
-pending:"Price to be confirmed",
-s1t:"Add products",
-s1d:"Put the products you want in your cart.",
-s2t:"Send your order",
-s2d:"WhatsApp opens with your order details ready to send.",
-s3t:"Confirm and pay",
-s3d:"Confirm availability and transfer details with the seller.",
-footer:"Home essentials for comfort",
-contact:"Orders and questions:",
+add:"Add to cart",quick:"Order now",
+s1t:"Add products",s1d:"Put the products you want in your cart.",
+s2t:"Send your order",s2d:"WhatsApp opens with your order details ready to send.",
+s3t:"Confirm and pay",s3d:"Confirm availability and transfer details with the seller.",
+footer:"Home essentials for comfort",contact:"Orders and questions:",
 payment:"Payment: Kaspi bank transfer arranged via WhatsApp",
-cartTitle:"Your cart",
-total:"Total",
+cartTitle:"Your cart",total:"Total",
 checkout:"Send order via WhatsApp",
 hint:"Your order is not paid yet. The seller will confirm availability and the final total. Please wait for confirmation before sending money.",
-empty:"Your cart is empty for now.",
-remove:"Remove",
+empty:"Your cart is empty for now.",remove:"Remove",
 order:"Hello! I would like to place an order:",
-unknown:"Price to be confirmed",
-qty:"Qty"
+unknown:"Price to be confirmed"
 }
 };
 
-let lang="ru",cart={};
+let lang="ru";
+let cart={};
 
 const money=n=>n.toLocaleString("ru-RU")+" ₸";
 
 function renderProducts(){
-const card=p=>`
-<article class="product">
-<div class="photo">
-<span class="tag">${p.tag[lang]}</span>
-<img src="assets/${p.image}" alt="${p.name[lang]}" loading="lazy">
-</div>
-<div class="product-body">
-<h3>${p.name[lang]}</h3>
-<div class="desc">${p.desc[lang]}</div>
-<div class="price ${p.price===null?"pending":""}">
-${p.price===null?dict[lang].pending:money(p.price)}
-${p.price===null?"":`<span class="old-price">${money(p.price+3000)}</span>`}
-</div>
-<div class="actions">
-<button class="add" data-add="${p.id}">${dict[lang].add}</button>
-<button class="quick" data-buy="${p.id}">${dict[lang].quick}</button>
-</div>
-</div>
-</article>`;
+  const card=p=>`
+    <article class="product">
+      <div class="photo">
+        <span class="tag">${p.tag[lang]}</span>
+        <img src="assets/${p.image}" alt="${p.name[lang]}" loading="lazy"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="image-fallback"><span>✦</span><span>HomeStyle</span></div>
+      </div>
+      <div class="product-body">
+        <h3>${p.name[lang]}</h3>
+        <div class="desc">${p.desc[lang]}</div>
+        <div class="price">
+          ${money(p.price)}
+          <span class="old-price">${money(p.price+3000)}</span>
+        </div>
+        <div class="actions">
+          <button class="add" data-add="${p.id}">${dict[lang].add}</button>
+          <button class="quick" data-buy="${p.id}">${dict[lang].quick}</button>
+        </div>
+      </div>
+    </article>`;
 
-const groups={
-clothes:["roller"],
-kitchen:["wrap","brush"],
-personal:["desk","ferris","love","carousel","eiffel"]
-};
+  const groups={
+    clothes:["roller"],
+    kitchen:["wrap","brush"],
+    personal:["desk","ferris","love","carousel","eiffel"]
+  };
 
-for(const [group,ids] of Object.entries(groups)){
-document.getElementById(group+"Grid").innerHTML=
-ids.map(id=>card(products.find(p=>p.id===id))).join("");
-}
+  for(const [group,ids] of Object.entries(groups)){
+    document.getElementById(group+"Grid").innerHTML=
+      ids.map(id=>card(products.find(p=>p.id===id))).join("");
+  }
 
-document.querySelectorAll("[data-add]").forEach(b=>{
-b.onclick=()=>add(b.dataset.add)
-});
-document.querySelectorAll("[data-buy]").forEach(b=>{
-b.onclick=()=>{
-add(b.dataset.buy);
-openCart()
-}
-});
+  document.querySelectorAll("[data-add]").forEach(b=>{
+    b.onclick=()=>add(b.dataset.add);
+  });
+  document.querySelectorAll("[data-buy]").forEach(b=>{
+    b.onclick=()=>{
+      add(b.dataset.buy);
+      openCart();
+    };
+  });
 }
 
 function setLang(l){
-lang=l;
-document.documentElement.lang=l;
-document.querySelectorAll("[data-t]").forEach(el=>{
-if(dict[l][el.dataset.t]!==undefined){
-el.innerHTML=dict[l][el.dataset.t]
-}
-});
-document.querySelectorAll("[data-lang]").forEach(b=>{
-b.classList.toggle("active",b.dataset.lang===l)
-});
-renderProducts();
-renderCart();
+  lang=l;
+  document.documentElement.lang=l;
+  document.querySelectorAll("[data-t]").forEach(el=>{
+    if(dict[l][el.dataset.t]!==undefined){
+      el.innerHTML=dict[l][el.dataset.t];
+    }
+  });
+  document.querySelectorAll("[data-lang]").forEach(b=>{
+    b.classList.toggle("active",b.dataset.lang===l);
+  });
+  renderProducts();
+  renderCart();
 }
 
 document.querySelectorAll("[data-lang]").forEach(b=>{
-b.onclick=()=>setLang(b.dataset.lang)
+  b.onclick=()=>setLang(b.dataset.lang);
 });
 
 function add(id){
-cart[id]=(cart[id]||0)+1;
-renderCart()
+  cart[id]=(cart[id]||0)+1;
+  renderCart();
 }
 function change(id,n){
-cart[id]=(cart[id]||0)+n;
-if(cart[id]<=0)delete cart[id];
-renderCart()
+  cart[id]=(cart[id]||0)+n;
+  if(cart[id]<=0)delete cart[id];
+  renderCart();
 }
 function removeItem(id){
-delete cart[id];
-renderCart()
+  delete cart[id];
+  renderCart();
 }
 function itemCount(){
-return Object.values(cart).reduce((a,b)=>a+b,0)
-}
-function hasUnknownPrice(){
-return Object.keys(cart).some(id=>
-products.find(p=>p.id===id).price===null
-)
+  return Object.values(cart).reduce((a,b)=>a+b,0);
 }
 function discount(){
-return itemCount()>=3&&!hasUnknownPrice()?1000:0
+  return itemCount()>=3?1000:0;
 }
 function total(){
-return Object.entries(cart).reduce((s,[id,q])=>{
-const p=products.find(x=>x.id===id);
-return s+(p.price||0)*q
-},0)-discount()
+  return Object.entries(cart).reduce((sum,[id,q])=>{
+    const p=products.find(x=>x.id===id);
+    return sum+p.price*q;
+  },0)-discount();
 }
 
 function renderCart(){
-const count=Object.values(cart).reduce((a,b)=>a+b,0);
-document.getElementById("cartCount").textContent=count;
-const entries=Object.entries(cart);
-const box=document.getElementById("cartItems");
+  document.getElementById("cartCount").textContent=itemCount();
+  const entries=Object.entries(cart);
+  const box=document.getElementById("cartItems");
 
-if(!entries.length){
-box.innerHTML='<div class="empty">'+dict[lang].empty+'</div>';
-document.getElementById("totalPrice").textContent=money(0);
-document.getElementById("discountLine").style.display="none";
-return
-}
+  if(!entries.length){
+    box.innerHTML='<div class="empty">'+dict[lang].empty+'</div>';
+    document.getElementById("totalPrice").textContent=money(0);
+    document.getElementById("discountLine").style.display="none";
+    return;
+  }
 
-box.innerHTML=entries.map(([id,q])=>{
-const p=products.find(x=>x.id===id);
-return `
-<div class="cart-item">
-<img src="assets/${p.image}" alt="">
-<div>
-<strong>${p.name[lang]}</strong>
-<small>${p.price===null?dict[lang].unknown:money(p.price)}</small>
-<div class="qty">
-<button onclick="change('${id}',-1)">−</button>
-${q}
-<button onclick="change('${id}',1)">+</button>
-</div>
-</div>
-<button class="remove" onclick="removeItem('${id}')">${dict[lang].remove}</button>
-</div>`
-}).join("");
+  box.innerHTML=entries.map(([id,q])=>{
+    const p=products.find(x=>x.id===id);
+    return `
+      <div class="cart-item">
+        <img src="assets/${p.image}" alt="${p.name[lang]}"
+          onerror="this.style.visibility='hidden'">
+        <div>
+          <strong>${p.name[lang]}</strong>
+          <small>${money(p.price)} × ${q}</small>
+          <div class="qty">
+            <button onclick="change('${id}',-1)">−</button>
+            ${q}
+            <button onclick="change('${id}',1)">+</button>
+          </div>
+        </div>
+        <button class="remove" onclick="removeItem('${id}')">${dict[lang].remove}</button>
+      </div>`;
+  }).join("");
 
-const unknown=hasUnknownPrice();
-document.getElementById("discountLine").style.display=
-itemCount()>=3?"flex":"none";
-document.getElementById("totalPrice").textContent=
-unknown?dict[lang].unknown:money(total());
+  document.getElementById("discountLine").style.display=
+    itemCount()>=3?"flex":"none";
+  document.getElementById("totalPrice").textContent=money(total());
 }
 
 function openCart(){
-document.getElementById("overlay").classList.add("show")
+  document.getElementById("overlay").classList.add("show");
 }
 function closeCart(){
-document.getElementById("overlay").classList.remove("show")
+  document.getElementById("overlay").classList.remove("show");
 }
 
 document.getElementById("openCart").onclick=openCart;
 document.getElementById("closeCart").onclick=closeCart;
-
 document.getElementById("overlay").addEventListener("click",e=>{
-if(e.target.id==="overlay")closeCart()
+  if(e.target.id==="overlay")closeCart();
 });
 
 document.getElementById("checkout").onclick=()=>{
-if(!Object.keys(cart).length){
-openCart();
-return
-}
+  if(!Object.keys(cart).length){
+    openCart();
+    return;
+  }
 
-const lines=Object.entries(cart).map(([id,q])=>{
-const p=products.find(x=>x.id===id);
-return "• "+p.name[lang]+" × "+q+" — "+
-(p.price===null?dict[lang].unknown:money(p.price*q))
-});
+  const lines=Object.entries(cart).map(([id,q])=>{
+    const p=products.find(x=>x.id===id);
+    return "• "+p.name[lang]+" × "+q+" — "+money(p.price*q);
+  });
 
-const unknown=Object.entries(cart).some(([id])=>
-products.find(p=>p.id===id).price===null
-);
+  const discountText=itemCount()>=3?
+    "Скидка за 3 товара: −1 000 ₸":"";
 
-const discountText=(itemCount()>=3)?
-"Скидка за 3 товара: −1 000 ₸":"";
+  const msg=[
+    dict[lang].order,
+    "",
+    ...lines,
+    "",
+    discountText,
+    "Итого: "+money(total()),
+    "Прошу подтвердить наличие и окончательную стоимость."
+  ].filter(Boolean).join("\n");
 
-const msg=[
-dict[lang].order,
-"",
-...lines,
-"",
-discountText,
-"Итого: "+(unknown?dict[lang].unknown:money(total())),
-"Прошу подтвердить наличие и окончательную стоимость."
-].filter(Boolean).join("\n");
-
-window.open(
-"https://wa.me/"+phone+"?text="+encodeURIComponent(msg),
-"_blank"
-);
+  window.open(
+    "https://wa.me/"+phone+"?text="+encodeURIComponent(msg),
+    "_blank"
+  );
 };
 
 setLang("ru");
