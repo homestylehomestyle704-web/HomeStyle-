@@ -2,614 +2,816 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#171411">
-<title>HomeStyle — уют начинается дома</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>HomeStyle — уют начинается дома</title>
+  <meta name="description" content="HomeStyle — полезные товары для дома, кухни и уюта с доставкой по Казахстану.">
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2YLJ9ZJFF5"></script>
-<script>
-window.dataLayer=window.dataLayer||[];
-function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());
-gtag('config','G-2YLJ9ZJFF5');
-</script>
+  <style>
+    :root {
+      --bg: #101010;
+      --panel: #191919;
+      --gold: #d6ad62;
+      --text: #f5f1e9;
+      --muted: #aaa39a;
+      --red: #ef5555;
+    }
 
-<style>
-:root{
---ink:#201c18;--gold:#d9a84f;--gold2:#f3d28f;
---cream:#fbf7f0;--muted:#766f66;--line:#e9dfd1;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);
-font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-button,a{font:inherit}
-button{cursor:pointer}
-.top{
-background:#171411;color:#fff;padding:16px max(5vw,20px);
-display:flex;align-items:center;justify-content:space-between;
-gap:18px;position:sticky;top:0;z-index:10;
-box-shadow:0 8px 24px #0002
-}
-.logo{font-weight:850;font-size:25px;letter-spacing:-1px;
-color:#fff;text-decoration:none}
-.logo span{color:var(--gold2)}
-.nav{display:flex;align-items:center;gap:10px}
-.lang{display:flex;background:#ffffff12;border:1px solid #ffffff35;
-border-radius:30px;padding:4px}
-.lang button{border:0;color:#eee;background:transparent;
-padding:8px 12px;border-radius:22px;font-size:13px}
-.lang button.active{background:var(--gold2);color:#21180c;font-weight:750}
-.cart-btn{border:1px solid #ffffff45;color:white;background:transparent;
-border-radius:30px;padding:10px 15px}
-.cart-btn b{color:var(--gold2)}
-.hero{
-min-height:470px;
-background:linear-gradient(90deg,#171411 0%,#171411ee 36%,#17141122 100%),
-url('assets/Eiffel-town.jpg') center 42%/cover;
-display:flex;align-items:center;padding:65px max(6vw,24px);color:white
-}
-.hero-inner{max-width:600px}
-.eyebrow{text-transform:uppercase;letter-spacing:3px;
-color:var(--gold2);font-size:12px;font-weight:800}
-.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.03;
-letter-spacing:-2px;margin:18px 0}
-.hero p{font-size:18px;color:#e8e0d6;line-height:1.6;max-width:460px}
-.primary{display:inline-block;border:0;
-background:linear-gradient(135deg,var(--gold2),var(--gold));
-color:#21180c;padding:14px 23px;border-radius:30px;
-text-decoration:none;font-weight:800;margin-top:15px;
-box-shadow:0 8px 22px #d9a84f35}
-.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;
-color:#f4e7d2;font-size:13px}
-.trust span{display:flex;gap:8px;align-items:center}
-main{max-width:1240px;margin:auto;padding:55px 22px}
-.section-head{display:flex;align-items:end;justify-content:space-between;
-gap:15px;margin-bottom:25px}
-.section-head h2{font-size:clamp(28px,4vw,40px);margin:0;letter-spacing:-1px}
-.section-head p{margin:8px 0 0;color:var(--muted)}
-.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.product{background:#fff;border:1px solid var(--line);border-radius:22px;
-overflow:hidden;box-shadow:0 10px 28px #30200d0b;
-display:flex;flex-direction:column}
-.photo{height:290px;background:#eee7dc;overflow:hidden;
-position:relative;touch-action:pan-y}
-.photo img{width:100%;height:100%;object-fit:cover;
-display:block;transition:opacity .2s}
-.product:hover .photo img{transform:scale(1.02)}
-.tag{position:absolute;top:14px;left:14px;background:#211c17;color:#fff;
-padding:7px 11px;border-radius:20px;font-size:12px;font-weight:700;z-index:2}
-.gallery-btn{position:absolute;top:50%;transform:translateY(-50%);
-width:35px;height:35px;border:0;border-radius:50%;
-background:#171411bb;color:white;font-size:23px;display:grid;place-items:center;z-index:3}
-.gallery-btn.prev{left:9px}
-.gallery-btn.next{right:9px}
-.gallery-count{position:absolute;bottom:10px;right:11px;
-background:#171411bd;color:white;border-radius:20px;
-padding:5px 10px;font-size:12px;z-index:3}
-.photo-error{display:grid;place-items:center;color:var(--muted);
-font-size:13px;padding:20px;text-align:center}
-.product-body{padding:19px;display:flex;flex-direction:column;flex:1}
-.product h3{font-size:21px;margin:0 0 8px}
-.desc{color:var(--muted);font-size:14px;line-height:1.5;min-height:42px}
-.price{font-size:25px;font-weight:850;margin:16px 0}
-.actions{display:flex;gap:9px;margin-top:auto}
-.add{flex:1;border:0;border-radius:12px;padding:12px;
-background:#211c17;color:#fff;font-weight:750}
-.add:hover{background:#3a3027}
-.quick{border:1px solid var(--line);background:white;
-border-radius:12px;padding:0 13px}
-.how{margin-top:55px;background:#f0e7d9;border-radius:24px;
-padding:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.step strong{display:block;margin:10px 0 5px}
-.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
-.num{width:34px;height:34px;border-radius:50%;background:#211c17;
-color:var(--gold2);display:grid;place-items:center;font-weight:800}
-footer{background:#171411;color:white;padding:35px max(5vw,22px);
-display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.footnote{color:#bfb6aa;font-size:13px}
-.wa{color:var(--gold2);text-decoration:none;font-weight:750}
-.overlay{position:fixed;inset:0;background:#0008;z-index:30;display:none}
-.overlay.show{display:block}
-.drawer{position:absolute;right:0;top:0;height:100%;
-width:min(460px,100%);background:#fff;padding:24px;
-overflow:auto;box-shadow:-12px 0 40px #0002}
-.drawer-head{display:flex;justify-content:space-between;align-items:center}
-.close{border:0;background:#f1ece5;border-radius:50%;
-width:38px;height:38px;font-size:22px}
-.cart-items{margin:22px 0}
-.cart-item{display:grid;grid-template-columns:68px 1fr auto;
-gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}
-.cart-item img{width:68px;height:68px;object-fit:cover;border-radius:12px}
-.cart-item small{display:block;color:var(--muted);margin-top:5px}
-.qty{display:flex;align-items:center;gap:8px;margin-top:8px}
-.qty button{border:1px solid var(--line);background:#fff;border-radius:7px;width:26px;height:26px}
-.remove{border:0;background:transparent;color:#a44}
-.total{display:flex;justify-content:space-between;font-size:20px;
-font-weight:850;padding:16px 0;border-top:1px solid var(--line)}
-.discount-row{display:flex;justify-content:space-between;
-color:#16834b;font-weight:750;padding:8px 0}
-.checkout{width:100%;border:0;border-radius:13px;padding:15px;
-background:#1e8e52;color:#fff;font-weight:800;font-size:16px}
-.hint{color:var(--muted);font-size:12px;line-height:1.5;margin-top:12px}
-.empty{text-align:center;color:var(--muted);padding:38px 10px}
-@media(max-width:850px){
-.products{grid-template-columns:repeat(2,minmax(0,1fr))}
-.hero{min-height:430px;background-position:58% center}
-.photo{height:250px}
-}
-@media(max-width:560px){
-.top{padding:12px 15px}
-.logo{font-size:21px}
-.lang button{padding:7px 8px;font-size:11px}
-.cart-btn{padding:9px 11px}
-.hero{padding:48px 22px;min-height:460px;background-position:60% center}
-.hero p{font-size:16px}
-.products{grid-template-columns:1fr;gap:15px}
-.photo{height:300px}
-.product{display:grid;grid-template-columns:42% 58%}
-.product .photo{height:100%;min-height:260px}
-.product-body{padding:15px}
-.product h3{font-size:18px}
-.desc{font-size:13px}
-.price{font-size:22px;margin:12px 0}
-.actions{flex-direction:column}
-.quick{padding:10px}
-.how{grid-template-columns:1fr;padding:24px}
-.section-head{align-items:start;flex-direction:column}
-main{padding:38px 15px}
-.gallery-btn{width:30px;height:30px;font-size:20px}
-}
-</style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+    }
+
+    button { font: inherit; cursor: pointer; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(15,15,15,.96);
+      border-bottom: 1px solid #302820;
+      padding: 16px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .languages {
+      display: flex;
+      gap: 5px;
+    }
+
+    .languages button {
+      background: #252525;
+      border: 1px solid #444;
+      color: white;
+      padding: 7px 9px;
+      border-radius: 7px;
+    }
+
+    .languages button.active {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px 45px;
+      background:
+        radial-gradient(ellipse at top, #382b19 0%, #171411 40%, #101010 78%);
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 7vw, 58px);
+      margin: 0 0 16px;
+      letter-spacing: 2px;
+    }
+
+    .hero h1 span { color: var(--gold); }
+
+    .hero p {
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 580px;
+      margin: 0 auto 25px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      color: #17120b;
+      background: var(--gold);
+      padding: 11px 18px;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    .benefits {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 20px 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .benefits span {
+      border: 1px solid #35302a;
+      border-radius: 30px;
+      padding: 9px 13px;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 25px 16px 90px;
+    }
+
+    .section-title {
+      color: var(--gold);
+      font-size: 25px;
+      margin: 40px 0 18px;
+    }
+
+    .category-title {
+      font-size: 20px;
+      margin: 30px 0 16px;
+      color: #eee4d3;
+      border-left: 3px solid var(--gold);
+      padding-left: 12px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .product {
+      background: var(--panel);
+      border: 1px solid #302b25;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform .2s, border-color .2s;
+    }
+
+    .product:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    .product img {
+      display: block;
+      width: 100%;
+      height: 235px;
+      object-fit: contain;
+      background: #080808;
+      padding: 12px;
+    }
+
+    .product-info { padding: 15px; }
+
+    .product h3 {
+      margin: 0 0 10px;
+      font-size: 17px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #352919;
+      color: var(--gold);
+      font-size: 11px;
+      padding: 6px 9px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    .prices {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 5px 0 14px;
+    }
+
+    .price {
+      color: var(--gold);
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .old-price {
+      color: var(--red);
+      text-decoration: line-through;
+      font-size: 14px;
+    }
+
+    .unknown-price {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .add-btn {
+      width: 100%;
+      padding: 12px;
+      border: 0;
+      border-radius: 8px;
+      color: #17120b;
+      background: var(--gold);
+      font-weight: bold;
+    }
+
+    .add-btn:hover { background: #f0cb83; }
+
+    .discount-box {
+      margin-top: 35px;
+      padding: 24px;
+      text-align: center;
+      background: linear-gradient(120deg, #302416, #191511);
+      border: 1px solid #72562d;
+      border-radius: 15px;
+    }
+
+    .discount-box h2 {
+      color: var(--gold);
+      margin-top: 0;
+    }
+
+    .cart-button {
+      position: fixed;
+      bottom: 20px;
+      right: 18px;
+      z-index: 20;
+      border: 0;
+      border-radius: 30px;
+      padding: 15px 21px;
+      background: var(--gold);
+      color: #17120b;
+      font-weight: bold;
+      box-shadow: 0 5px 25px #0009;
+    }
+
+    .cart-count {
+      background: #17120b;
+      color: var(--gold);
+      padding: 3px 7px;
+      border-radius: 20px;
+      margin-left: 5px;
+    }
+
+    .overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      background: #000b;
+    }
+
+    .overlay.show { display: block; }
+
+    .cart-panel {
+      position: absolute;
+      right: 0;
+      top: 0;
+      height: 100%;
+      width: min(430px, 100%);
+      overflow-y: auto;
+      padding: 22px;
+      background: #171717;
+      border-left: 1px solid #493a25;
+    }
+
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .close-btn {
+      background: transparent;
+      color: white;
+      border: 0;
+      font-size: 27px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid #38332c;
+    }
+
+    .remove-btn {
+      color: var(--red);
+      background: transparent;
+      border: 0;
+    }
+
+    .cart-total {
+      font-size: 20px;
+      color: var(--gold);
+      font-weight: bold;
+      margin: 20px 0;
+    }
+
+    .discount-note {
+      color: #9cce9c;
+      font-size: 14px;
+    }
+
+    .checkout {
+      width: 100%;
+      padding: 15px;
+      border: 0;
+      border-radius: 9px;
+      background: #25d366;
+      color: #071b0d;
+      font-weight: bold;
+    }
+
+    .empty {
+      color: var(--muted);
+      text-align: center;
+      padding: 35px 0;
+    }
+
+    footer {
+      padding: 35px 15px;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid #302820;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 480px) {
+      header { padding: 13px 12px; }
+      .logo { font-size: 20px; }
+      .languages button { padding: 6px; font-size: 12px; }
+      .products { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .product img { height: 165px; }
+      .product-info { padding: 11px; }
+      .product h3 { font-size: 14px; }
+      .price { font-size: 17px; }
+      .old-price { font-size: 12px; }
+      .add-btn { font-size: 12px; padding: 11px 5px; }
+    }
+  </style>
 </head>
 
 <body>
-<header class="top">
-<a class="logo" href="#">Home<span>Style</span></a>
-<div class="nav">
-<div class="lang" aria-label="Language">
-<button class="active" data-lang="ru">RU</button>
-<button data-lang="kk">ҚАЗ</button>
-<button data-lang="en">EN</button>
-</div>
-<button class="cart-btn" id="openCart">🛒 <span data-t="cart">Корзина</span> <b id="cartCount">0</b></button>
-</div>
+
+<header>
+  <div class="logo">HomeStyle</div>
+  <div class="languages">
+    <button class="active" onclick="setLanguage('ru',this)">RU</button>
+    <button onclick="setLanguage('kz',this)">ҚАЗ</button>
+    <button onclick="setLanguage('en',this)">EN</button>
+  </div>
 </header>
 
 <section class="hero">
-<div class="hero-inner">
-<div class="eyebrow" data-t="eyebrow">Маленькие детали — большой уют</div>
-<h1 data-t="heroTitle">Уют начинается<br>с HomeStyle</h1>
-<p data-t="heroText">Практичные и красивые товары для дома, которые делают каждый день комфортнее.</p>
-<a class="primary" href="#products" data-t="shop">Смотреть товары →</a>
-<div class="trust">
-<span>✦ <span data-t="trust1">Подборка для дома</span></span>
-<span>✓ <span data-t="trust2">Заказ через WhatsApp</span></span>
-<span>♡ <span data-t="trust3">С заботой о деталях</span></span>
-</div>
-</div>
+  <h1 id="heroTitle">Уют начинается <span>дома</span></h1>
+  <p id="heroText">
+    Полезные и стильные товары, которые делают повседневную жизнь удобнее.
+    Выбирай понравившееся и заказывай с доставкой по Казахстану.
+  </p>
+  <div class="hero-badge" id="heroBadge">
+    Скидка 1 000 ₸ при покупке от 3 товаров!
+  </div>
 </section>
+
+<div class="benefits">
+  <span id="benefit1">🚚 Доставка по Казахстану</span>
+  <span id="benefit2">💬 Заказ через WhatsApp</span>
+  <span id="benefit3">✨ Товары для каждого дня</span>
+</div>
 
 <main>
-<div class="section-head" id="products">
-<div>
-<h2 data-t="productsTitle">Наши товары</h2>
-<p data-t="productsSub">Выберите то, что сделает ваш дом уютнее</p>
-</div>
-</div>
+  <h2 class="section-title" id="catalogTitle">Наш каталог</h2>
 
-<section class="products" id="productGrid">
+  <h3 class="category-title" id="clothesTitle">👕 Для одежды</h3>
+  <div class="products" id="clothesProducts"></div>
 
-<article class="product">
-<div class="photo" data-gallery="eiffel">
-<span class="tag" data-t="tagBestseller">Хит продаж</span>
-<img id="photo-eiffel" src="assets/Eiffel-town.jpg" alt="Эйфелева башня — ночник">
-<button class="gallery-btn prev" data-prev="eiffel" aria-label="Предыдущее фото">‹</button>
-<button class="gallery-btn next" data-next="eiffel" aria-label="Следующее фото">›</button>
-<span class="gallery-count" id="count-eiffel">1/2</span>
-</div>
-<div class="product-body">
-<h3 data-t="p1">Эйфелева башня — ночник</h3>
-<div class="desc" data-t="d1">Атмосферный тёплый свет и стильный акцент для комнаты.</div>
-<div class="price">5 999 ₸</div>
-<div class="actions">
-<button class="add" data-add="eiffel" data-t="add">В корзину</button>
-<button class="quick" data-buy="eiffel" data-t="quick">Заказать</button>
-</div>
-</div>
-</article>
+  <h3 class="category-title" id="kitchenTitle">🍽 Для кухни</h3>
+  <div class="products" id="kitchenProducts"></div>
 
-<article class="product">
-<div class="photo" data-gallery="roller">
-<span class="tag" data-t="tagOffer">Скидка при покупке от 3 товаров</span>
-<img id="photo-roller" src="assets/Roller.PNG" alt="Розовый чистящий ролик">
-<button class="gallery-btn prev" data-prev="roller" aria-label="Предыдущее фото">‹</button>
-<button class="gallery-btn next" data-next="roller" aria-label="Следующее фото">›</button>
-<span class="gallery-count" id="count-roller">1/2</span>
-</div>
-<div class="product-body">
-<h3 data-t="p2">Чистящий ролик для одежды</h3>
-<div class="desc" data-t="d2">Помогает собирать шерсть и ворс с одежды и мебели.</div>
-<div class="price">2 999 ₸</div>
-<div class="actions">
-<button class="add" data-add="roller" data-t="add">В корзину</button>
-<button class="quick" data-buy="roller" data-t="quick">Заказать</button>
-</div>
-</div>
-</article>
+  <h3 class="category-title" id="homeTitle">💡 Для уюта и личного использования</h3>
+  <div class="products" id="homeProducts"></div>
 
-<article class="product">
-<div class="photo" data-gallery="desk">
-<span class="tag" data-t="tagNew">Для учёбы и работы</span>
-<img id="photo-desk" src="assets/Lamp.PNG" alt="Белая настольная LED лампа">
-<button class="gallery-btn prev" data-prev="desk" aria-label="Предыдущее фото">‹</button>
-<button class="gallery-btn next" data-next="desk" aria-label="Следующее фото">›</button>
-<span class="gallery-count" id="count-desk">1/3</span>
-</div>
-<div class="product-body">
-<h3 data-t="p3">Настольная LED-лампа</h3>
-<div class="desc" data-t="d3">Удобное освещение для рабочего стола и чтения.</div>
-<div class="price">6 999 ₸</div>
-<div class="actions">
-<button class="add" data-add="desk" data-t="add">В корзину</button>
-<button class="quick" data-buy="desk" data-t="quick">Заказать</button>
-</div>
-</div>
-</article>
-</section>
-
-<section class="how">
-<div class="step"><div class="num">1</div><strong data-t="s1t">Добавьте товары</strong><p data-t="s1d">Соберите нужные товары в корзине.</p></div>
-<div class="step"><div class="num">2</div><strong data-t="s2t">Отправьте заказ</strong><p data-t="s2d">Мы откроем WhatsApp с готовым сообщением о заказе.</p></div>
-<div class="step"><div class="num">3</div><strong data-t="s3t">Подтвердите и оплатите</strong><p data-t="s3d">Согласуйте наличие и реквизиты для перевода с продавцом.</p></div>
-</section>
+  <div class="discount-box">
+    <h2 id="discountTitle">🎁 Специальное предложение</h2>
+    <p id="discountText">
+      Добавь в корзину 3 или больше товаров и получи скидку 1 000 ₸!
+    </p>
+  </div>
 </main>
 
+<button class="cart-button" onclick="openCart()">
+  🛒 <span id="cartButtonText">Корзина</span>
+  <span class="cart-count" id="cartCount">0</span>
+</button>
+
+<div class="overlay" id="overlay" onclick="outsideClose(event)">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h2 id="cartTitle">Твоя корзина</h2>
+      <button class="close-btn" onclick="closeCart()">×</button>
+    </div>
+
+    <div id="cartItems"></div>
+    <div id="cartSummary"></div>
+
+    <button class="checkout" onclick="checkout()" id="checkoutButton">
+      Заказать через WhatsApp
+    </button>
+  </div>
+</div>
+
 <footer>
-<div>
-<a class="logo" href="#">Home<span>Style</span></a>
-<div class="footnote" data-t="footer">Товары для уюта и комфорта</div>
-</div>
-<div>
-<div data-t="contact">Заказы и вопросы:</div>
-<a class="wa" href="https://wa.me/77005551221" target="_blank" rel="noopener">WhatsApp: +7 700 555 12 21</a>
-</div>
-<div class="footnote" data-t="payment">Оплата: перевод на Kaspi по согласованию в WhatsApp</div>
+  <strong style="color:#d6ad62">HomeStyle</strong>
+  <div id="footerText">Уют начинается дома.</div>
+  <div>© 2026 HomeStyle</div>
 </footer>
 
-<div class="overlay" id="overlay">
-<aside class="drawer">
-<div class="drawer-head">
-<h2 data-t="cartTitle">Ваша корзина</h2>
-<button class="close" id="closeCart">×</button>
-</div>
-<div class="cart-items" id="cartItems"></div>
-<div class="discount-row">
-<span data-t="discount">Скидка</span>
-<span id="discountPrice">0 ₸</span>
-</div>
-<div class="total">
-<span data-t="total">Итого</span>
-<span id="totalPrice">0 ₸</span>
-</div>
-<button class="checkout" id="checkout" data-t="checkout">Отправить заказ в WhatsApp</button>
-<p class="hint" data-t="hint">Заказ ещё не оплачен. Продавец подтвердит наличие, итоговую сумму и отправит реквизиты для перевода. Не переводите деньги до подтверждения заказа.</p>
-</aside>
-</div>
-
 <script>
-const phone="77005551221";
+  const WHATSAPP_NUMBER = "77005551221";
 
-const products={
-eiffel:{
-price:5999,
-img:"assets/Eiffel-town.jpg",
-images:["assets/Eiffel-town.jpg","assets/Eiffel-town-2.jpg"],
-names:{ru:"Эйфелева башня — ночник",kk:"Эйфель мұнарасы — түнгі шам",en:"Eiffel Tower night light"}
-},
-roller:{
-price:2999,
-img:"assets/Roller.PNG",
-images:["assets/Roller.PNG","assets/Roller-2.PNG"],
-names:{ru:"Чистящий ролик для одежды",kk:"Киім тазалайтын ролик",en:"Lint roller"}
-},
-desk:{
-price:6999,
-img:"assets/Lamp.PNG",
-images:["assets/Lamp.PNG","assets/Lamp-2.PNG","assets/Lamp-3.PNG"],
-names:{ru:"Настольная LED-лампа",kk:"Үстелге арналған LED шам",en:"LED desk lamp"}
-}
-};
+  const products = [
+    {
+      id: "roller",
+      category: "clothes",
+      image: "assets/roller.webp",
+      price: 2999,
+      oldPrice: 4999,
+      tag: "Подарок: 3 блока",
+      names: {
+        ru: "Ролик для чистки одежды",
+        kz: "Киім тазалауға арналған ролик",
+        en: "Lint Remover Roller"
+      }
+    },
+    {
+      id: "wrap",
+      category: "kitchen",
+      image: "assets/food-wrap-cutter.jpg",
+      price: null,
+      oldPrice: null,
+      tag: "Для кухни",
+      names: {
+        ru: "Диспенсер для пищевой плёнки",
+        kz: "Ас пленкасына арналған диспенсер",
+        en: "Food Wrap Dispenser"
+      }
+    },
+    {
+      id: "brush",
+      category: "kitchen",
+      image: "assets/dish-cleaning-brush.webp",
+      price: null,
+      oldPrice: null,
+      tag: "Для кухни",
+      names: {
+        ru: "Щётка для мытья посуды",
+        kz: "Ыдыс жууға арналған щетка",
+        en: "Dish Cleaning Brush"
+      }
+    },
+    {
+      id: "desk",
+      category: "home",
+      image: "assets/desk-lamp.png",
+      price: 6999,
+      oldPrice: 8999,
+      tag: "Для учёбы и работы",
+      names: {
+        ru: "Настольная LED-лампа",
+        kz: "Үстелге арналған LED шам",
+        en: "LED Desk Lamp"
+      }
+    },
+    {
+      id: "carousel",
+      category: "home",
+      image: "assets/carousel-lamp.webp",
+      price: null,
+      oldPrice: null,
+      tag: "Атмосфера дома",
+      names: {
+        ru: "Ночник «Карусель»",
+        kz: "«Карусель» түнгі шамы",
+        en: "Carousel Night Light"
+      }
+    },
+    {
+      id: "ferris",
+      category: "home",
+      image: "assets/ferris-wheel-lamp.jpg",
+      price: null,
+      oldPrice: null,
+      tag: "Оригинальный подарок",
+      names: {
+        ru: "Ночник «Колесо обозрения»",
+        kz: "«Айналу дөңгелегі» түнгі шамы",
+        en: "Ferris Wheel Night Light"
+      }
+    },
+    {
+      id: "love",
+      category: "home",
+      image: "assets/love-heart-lamp.jpg",
+      price: null,
+      oldPrice: null,
+      tag: "Для подарка",
+      names: {
+        ru: "Ночник «Сердце»",
+        kz: "«Жүрек» түнгі шамы",
+        en: "Love Heart Night Light"
+      }
+    },
+    {
+      id: "eiffel",
+      category: "home",
+      image: "assets/eiffel-lamp.webp",
+      price: 5999,
+      oldPrice: 7999,
+      tag: "Хит продаж",
+      names: {
+        ru: "Ночник «Эйфелева башня»",
+        kz: "«Эйфель мұнарасы» түнгі шамы",
+        en: "Eiffel Tower Night Light"
+      }
+    }
+  ];
 
-const dict={
-ru:{
-cart:"Корзина",eyebrow:"Маленькие детали — большой уют",
-heroTitle:"Уют начинается<br>с HomeStyle",
-heroText:"Практичные и красивые товары для дома, которые делают каждый день комфортнее.",
-shop:"Смотреть товары →",trust1:"Подборка для дома",
-trust2:"Заказ через WhatsApp",trust3:"С заботой о деталях",
-productsTitle:"Наши товары",productsSub:"Выберите то, что сделает ваш дом уютнее",
-tagBestseller:"Хит продаж",tagOffer:"Скидка 1 000 ₸ от 3 товаров",
-tagNew:"Для учёбы и работы",
-p1:products.eiffel.names.ru,d1:"Атмосферный тёплый свет и стильный акцент для комнаты.",
-p2:products.roller.names.ru,d2:"Помогает собирать шерсть и ворс с одежды и мебели.",
-p3:products.desk.names.ru,d3:"Удобное освещение для рабочего стола и чтения.",
-add:"В корзину",quick:"Заказать",
-s1t:"Добавьте товары",s1d:"Соберите нужные товары в корзине.",
-s2t:"Отправьте заказ",s2d:"Мы откроем WhatsApp с готовым сообщением о заказе.",
-s3t:"Подтвердите и оплатите",s3d:"Согласуйте наличие и реквизиты для перевода с продавцом.",
-footer:"Товары для уюта и комфорта",contact:"Заказы и вопросы:",
-payment:"Оплата: перевод на Kaspi по согласованию в WhatsApp",
-cartTitle:"Ваша корзина",total:"Итого",discount:"Скидка",
-checkout:"Отправить заказ в WhatsApp",
-hint:"Заказ ещё не оплачен. Продавец подтвердит наличие, итоговую сумму и отправит реквизиты для перевода. Не переводите деньги до подтверждения заказа.",
-empty:"В корзине пока пусто.",remove:"Удалить",
-order:"Здравствуйте! Хочу оформить заказ:",sum:"Итого",qty:"Количество",
-discountMessage:"Скидка за покупку от 3 товаров"
-},
-kk:{
-cart:"Себет",eyebrow:"Кішкентай бөлшектер — үлкен жайлылық",
-heroTitle:"Жайлылық<br>HomeStyle-тан басталады",
-heroText:"Күнделікті өмірді жайлы ететін үйге арналған әдемі әрі пайдалы тауарлар.",
-shop:"Тауарларды көру →",trust1:"Үйге арналған таңдау",
-trust2:"WhatsApp арқылы тапсырыс",trust3:"Әр бөлшекке қамқорлық",
-productsTitle:"Біздің тауарлар",productsSub:"Үйіңізге жайлылық қосатын тауарды таңдаңыз",
-tagBestseller:"Хит тауар",tagOffer:"3 тауардан бастап 1 000 ₸ жеңілдік",
-tagNew:"Оқу мен жұмысқа",
-p1:products.eiffel.names.kk,d1:"Бөлмеге жылы жарық пен ерекше сән береді.",
-p2:products.roller.names.kk,d2:"Киім мен жиһаздағы жүн мен түкті жинауға көмектеседі.",
-p3:products.desk.names.kk,d3:"Жұмыс үстелі мен кітап оқуға арналған ыңғайлы жарық.",
-add:"Себетке қосу",quick:"Тапсырыс беру",
-s1t:"Тауарларды қосыңыз",s1d:"Қажетті тауарларды себетке жинаңыз.",
-s2t:"Тапсырысты жіберіңіз",s2d:"WhatsApp-та дайын тапсырыс хабарламасы ашылады.",
-s3t:"Растаңыз және төлеңіз",s3d:"Тауардың бар-жоғын және аударым деректерін сатушымен келісіңіз.",
-footer:"Үйге арналған жайлылық тауарлары",contact:"Тапсырыс пен сұрақтар:",
-payment:"Төлем: WhatsApp арқылы келісілген Kaspi аударымы",
-cartTitle:"Сіздің себетіңіз",total:"Барлығы",discount:"Жеңілдік",
-checkout:"Тапсырысты WhatsApp-қа жіберу",
-hint:"Тапсырыс әлі төленген жоқ. Сатушы тауардың бар-жоғын және жалпы соманы растап, аударым деректерін жібереді. Растамай тұрып ақша аудармаңыз.",
-empty:"Себет әзірге бос.",remove:"Жою",
-order:"Сәлеметсіз бе! Тапсырыс бергім келеді:",sum:"Барлығы",qty:"Саны",
-discountMessage:"3 немесе одан көп тауарға жеңілдік"
-},
-en:{
-cart:"Cart",eyebrow:"Small details — a cozier home",
-heroTitle:"Comfort starts<br>with HomeStyle",
-heroText:"Practical, beautiful home essentials that make everyday life more comfortable.",
-shop:"Shop products →",trust1:"Thoughtful home picks",
-trust2:"Order via WhatsApp",trust3:"Care in every detail",
-productsTitle:"Our products",productsSub:"Choose something to make your home feel cozier",
-tagBestseller:"Bestseller",tagOffer:"₸1,000 off 3 or more items",
-tagNew:"For work & study",
-p1:products.eiffel.names.en,d1:"Warm ambient light and a stylish accent for your room.",
-p2:products.roller.names.en,d2:"Helps remove lint and pet hair from clothes and furniture.",
-p3:products.desk.names.en,d3:"Convenient lighting for your desk and reading.",
-add:"Add to cart",quick:"Order now",
-s1t:"Add products",s1d:"Put the products you want in your cart.",
-s2t:"Send your order",s2d:"WhatsApp opens with your order details ready to send.",
-s3t:"Confirm and pay",s3d:"Confirm availability and transfer details with the seller.",
-footer:"Home essentials for comfort",contact:"Orders and questions:",
-payment:"Payment: Kaspi bank transfer arranged via WhatsApp",
-cartTitle:"Your cart",total:"Total",discount:"Discount",
-checkout:"Send order via WhatsApp",
-hint:"Your order is not paid yet. The seller will confirm availability, the final total and send transfer details. Please wait for confirmation before sending money.",
-empty:"Your cart is empty for now.",remove:"Remove",
-order:"Hello! I would like to place an order:",sum:"Total",qty:"Qty",
-discountMessage:"Discount for 3 or more items"
-}
-};
+  const translations = {
+    ru: {
+      heroTitle: 'Уют начинается <span>дома</span>',
+      heroText: "Полезные и стильные товары, которые делают повседневную жизнь удобнее. Выбирай понравившееся и заказывай с доставкой по Казахстану.",
+      heroBadge: "Скидка 1 000 ₸ при покупке от 3 товаров!",
+      benefit1: "🚚 Доставка по Казахстану",
+      benefit2: "💬 Заказ через WhatsApp",
+      benefit3: "✨ Товары для каждого дня",
+      catalogTitle: "Наш каталог",
+      clothesTitle: "👕 Для одежды",
+      kitchenTitle: "🍽 Для кухни",
+      homeTitle: "💡 Для уюта и личного использования",
+      discountTitle: "🎁 Специальное предложение",
+      discountText: "Добавь в корзину 3 или больше товаров и получи скидку 1 000 ₸!",
+      cartButtonText: "Корзина",
+      cartTitle: "Твоя корзина",
+      checkoutButton: "Заказать через WhatsApp",
+      add: "Добавить в корзину",
+      selectPrice: "Уточнить цену",
+      empty: "Корзина пока пустая",
+      total: "Итого",
+      discount: "Скидка",
+      footerText: "Уют начинается дома.",
+      askPrice: "Цена уточняется"
+    },
+    kz: {
+      heroTitle: 'Жайлылық <span>үйден</span> басталады',
+      heroText: "Күнделікті өмірді ыңғайлы ететін пайдалы әрі сәнді тауарлар. Өзіңе ұнағанын таңда да, Қазақстан бойынша жеткізумен тапсырыс бер.",
+      heroBadge: "3 тауардан бастап 1 000 ₸ жеңілдік!",
+      benefit1: "🚚 Қазақстан бойынша жеткізу",
+      benefit2: "💬 WhatsApp арқылы тапсырыс",
+      benefit3: "✨ Күнделікті тауарлар",
+      catalogTitle: "Біздің каталог",
+      clothesTitle: "👕 Киімге арналған",
+      kitchenTitle: "🍽 Ас үйге арналған",
+      homeTitle: "💡 Үй жайлылығы мен жеке қолдануға",
+      discountTitle: "🎁 Арнайы ұсыныс",
+      discountText: "Себетке 3 немесе одан көп тауар қосып, 1 000 ₸ жеңілдік ал!",
+      cartButtonText: "Себет",
+      cartTitle: "Себетің",
+      checkoutButton: "WhatsApp арқылы тапсырыс беру",
+      add: "Себетке қосу",
+      selectPrice: "Бағасын сұрау",
+      empty: "Себет әзірге бос",
+      total: "Барлығы",
+      discount: "Жеңілдік",
+      footerText: "Жайлылық үйден басталады.",
+      askPrice: "Бағасы нақтыланады"
+    },
+    en: {
+      heroTitle: 'Comfort starts <span>at home</span>',
+      heroText: "Useful and stylish products that make everyday life easier. Choose your favorites and order with delivery across Kazakhstan.",
+      heroBadge: "1,000 ₸ off when you buy 3 or more items!",
+      benefit1: "🚚 Delivery across Kazakhstan",
+      benefit2: "💬 Order via WhatsApp",
+      benefit3: "✨ Everyday essentials",
+      catalogTitle: "Our Catalog",
+      clothesTitle: "👕 Clothing Care",
+      kitchenTitle: "🍽 Kitchen",
+      homeTitle: "💡 Home Comfort & Personal Use",
+      discountTitle: "🎁 Special Offer",
+      discountText: "Add 3 or more items to your cart and get 1,000 ₸ off!",
+      cartButtonText: "Cart",
+      cartTitle: "Your Cart",
+      checkoutButton: "Order via WhatsApp",
+      add: "Add to Cart",
+      selectPrice: "Ask for price",
+      empty: "Your cart is empty",
+      total: "Total",
+      discount: "Discount",
+      footerText: "Comfort starts at home.",
+      askPrice: "Price on request"
+    }
+  };
 
-let lang="ru";
-let cart={};
-const galleryIndex={eiffel:0,roller:0,desk:0};
-const galleryToken={eiffel:0,roller:0,desk:0};
+  let language = "ru";
+  let cart = [];
 
-const money=n=>n.toLocaleString("ru-RU")+" ₸";
+  function money(value) {
+    return value.toLocaleString("ru-RU") + " ₸";
+  }
 
-function showPhoto(id,requestedIndex){
-const item=products[id];
-if(!item||!item.images.length)return;
-const index=((requestedIndex%item.images.length)+item.images.length)%item.images.length;
-const token=++galleryToken[id];
-const probe=new Image();
-probe.onload=()=>{
-if(token!==galleryToken[id])return;
-galleryIndex[id]=index;
-const img=document.getElementById("photo-"+id);
-const photo=img.closest(".photo");
-img.src=probe.src;
-img.style.display="block";
-photo.classList.remove("photo-error");
-document.getElementById("count-"+id).textContent=(index+1)+"/"+item.images.length;
-};
-probe.onerror=()=>{
-if(token!==galleryToken[id])return;
-const img=document.getElementById("photo-"+id);
-img.style.display="none";
-img.closest(".photo").classList.add("photo-error");
-img.closest(".photo").querySelector(".gallery-count").textContent="";
-};
-probe.src=item.images[index];
-}
+  function setLanguage(lang, button) {
+    language = lang;
+    document.querySelectorAll(".languages button").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
 
-function nextPhoto(id){
-if(products[id].images.length<2)return;
-showPhoto(id,galleryIndex[id]+1);
-}
-function prevPhoto(id){
-if(products[id].images.length<2)return;
-showPhoto(id,galleryIndex[id]-1);
-}
+    const t = translations[lang];
 
-document.querySelectorAll("[data-next]").forEach(button=>{
-button.addEventListener("click",()=>nextPhoto(button.dataset.next));
-});
-document.querySelectorAll("[data-prev]").forEach(button=>{
-button.addEventListener("click",()=>prevPhoto(button.dataset.prev));
-});
+    Object.keys(t).forEach(key => {
+      const element = document.getElementById(key);
+      if (element) element.innerHTML = t[key];
+    });
 
-document.querySelectorAll("[data-gallery]").forEach(photo=>{
-let startX=0,startY=0;
-photo.addEventListener("touchstart",e=>{
-startX=e.changedTouches[0].screenX;
-startY=e.changedTouches[0].screenY;
-},{passive:true});
-photo.addEventListener("touchend",e=>{
-const dx=e.changedTouches[0].screenX-startX;
-const dy=e.changedTouches[0].screenY-startY;
-if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){
-if(dx<0)nextPhoto(photo.dataset.gallery);
-else prevPhoto(photo.dataset.gallery);
-}
-},{passive:true});
-});
+    renderProducts();
+    renderCart();
+  }
 
-function setLang(l){
-lang=l;
-document.documentElement.lang=l;
-document.querySelectorAll("[data-t]").forEach(el=>{
-const value=dict[l][el.dataset.t];
-if(value!==undefined)el.innerHTML=value;
-});
-document.querySelectorAll("[data-lang]").forEach(button=>{
-button.classList.toggle("active",button.dataset.lang===l);
-});
-renderCart();
-}
+  function renderProducts() {
+    ["clothes", "kitchen", "home"].forEach(category => {
+      const container = document.getElementById(category + "Products");
+      container.innerHTML = "";
 
-document.querySelectorAll("[data-lang]").forEach(button=>{
-button.addEventListener("click",()=>setLang(button.dataset.lang));
-});
+      products.filter(p => p.category === category).forEach(product => {
+        const card = document.createElement("article");
+        card.className = "product";
 
-function add(id){
-cart[id]=(cart[id]||0)+1;
-renderCart();
-}
-function remove(id){
-delete cart[id];
-renderCart();
-}
-function change(id,n){
-cart[id]=(cart[id]||1)+n;
-if(cart[id]<=0)delete cart[id];
-renderCart();
-}
-function count(){
-return Object.values(cart).reduce((a,b)=>a+b,0);
-}
+        const priceHTML = product.price !== null
+          ? `<div class="prices">
+               <span class="price">${money(product.price)}</span>
+               <span class="old-price">${money(product.oldPrice)}</span>
+             </div>`
+          : `<div class="prices"><span class="unknown-price">${translations[language].askPrice}</span></div>`;
 
-/* СУММА И СКИДКА */
-function subtotal(){
-return Object.entries(cart).reduce(
-(sum,[id,q])=>sum+products[id].price*q,0
-);
-}
+        card.innerHTML = `
+          <img src="${product.image}" alt="${product.names[language]}"
+               loading="lazy"
+               onerror="this.onerror=null;this.style.display='none';">
+          <div class="product-info">
+            <span class="tag">${product.tag}</span>
+            <h3>${product.names[language]}</h3>
+            ${priceHTML}
+            <button class="add-btn" onclick="addToCart('${product.id}')">
+              ${product.price === null ? translations[language].selectPrice : translations[language].add}
+            </button>
+          </div>
+        `;
 
-/* СКИДКА ТОЛЬКО ОДИН РАЗ НА ВЕСЬ ЗАКАЗ */
-function discount(){
-return count()>=3?1000:0;
-}
+        container.appendChild(card);
+      });
+    });
+  }
 
-function total(){
-return Math.max(0,subtotal()-discount());
-}
+  function addToCart(id) {
+    const product = products.find(p => p.id === id);
+    const existing = cart.find(item => item.id === id);
 
-function renderCart(){
-document.getElementById("cartCount").textContent=count();
-const box=document.getElementById("cartItems");
-const entries=Object.entries(cart);
+    if (existing) {
+      existing.quantity++;
+    } else {
+      cart.push({ id, quantity: 1 });
+    }
 
-if(!entries.length){
-box.innerHTML='<div class="empty">'+dict[lang].empty+'</div>';
-document.getElementById("discountPrice").textContent=money(0);
-document.getElementById("totalPrice").textContent=money(0);
-return;
-}
+    renderCart();
+  }
 
-box.innerHTML=entries.map(([id,q])=>`
-<div class="cart-item">
-<img src="${products[id].img}" alt="">
-<div>
-<strong>${products[id].names[lang]}</strong>
-<small>${money(products[id].price)}</small>
-<div class="qty">
-<button onclick="change('${id}',-1)">−</button>
-${q}
-<button onclick="change('${id}',1)">+</button>
-</div>
-</div>
-<button class="remove" onclick="remove('${id}')">${dict[lang].remove}</button>
-</div>
-`).join("");
+  function removeFromCart(id) {
+    cart = cart.filter(item => item.id !== id);
+    renderCart();
+  }
 
-document.getElementById("discountPrice").textContent="-"+money(discount());
-document.getElementById("totalPrice").textContent=money(total());
-}
+  function calculateCart() {
+    let total = 0;
+    let hasUnknownPrice = false;
+    let count = 0;
 
-function openCart(){
-document.getElementById("overlay").classList.add("show");
-}
-function closeCart(){
-document.getElementById("overlay").classList.remove("show");
-}
-document.getElementById("openCart").onclick=openCart;
-document.getElementById("closeCart").onclick=closeCart;
-document.getElementById("overlay").addEventListener("click",e=>{
-if(e.target.id==="overlay")closeCart();
-});
+    cart.forEach(item => {
+      const product = products.find(p => p.id === item.id);
+      count += item.quantity;
 
-document.querySelectorAll("[data-add]").forEach(button=>{
-button.addEventListener("click",()=>{
-add(button.dataset.add);
-const oldText=dict[lang].add;
-button.textContent=oldText+" ✓";
-setTimeout(()=>{button.textContent=dict[lang].add;},900);
-});
-});
+      if (product.price === null) {
+        hasUnknownPrice = true;
+      } else {
+        total += product.price * item.quantity;
+      }
+    });
 
-/* ЗАКАЗ WHATSAPP */
-function sendOrder(){
-if(!count()){
-openCart();
-return;
-}
+    const discount = count >= 3 && !hasUnknownPrice ? 1000 : 0;
 
-const lines=Object.entries(cart).map(([id,q])=>
-"• "+products[id].names[lang]+" × "+q+" — "+money(products[id].price*q)
-);
+    return { total, discount, count, hasUnknownPrice };
+  }
 
-const msg=[
-dict[lang].order,
-"",
-...lines,
-"",
-"Сумма до скидки: "+money(subtotal()),
-dict[lang].discountMessage+": -"+money(discount()),
-dict[lang].sum+": "+money(total()),
-"",
-"WhatsApp: +7 700 555 12 21",
-"Payment by Kaspi transfer after order confirmation."
-].join("\n");
+  function renderCart() {
+    const container = document.getElementById("cartItems");
+    const summary = document.getElementById("cartSummary");
+    const countElement = document.getElementById("cartCount");
+    const t = translations[language];
 
-window.open(
-"https://wa.me/"+phone+"?text="+encodeURIComponent(msg),
-"_blank"
-);
-}
+    const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+    countElement.textContent = count;
 
-document.getElementById("checkout").onclick=sendOrder;
+    if (cart.length === 0) {
+      container.innerHTML = `<div class="empty">${t.empty}</div>`;
+      summary.innerHTML = "";
+      return;
+    }
 
-document.querySelectorAll("[data-buy]").forEach(button=>{
-button.addEventListener("click",()=>{
-add(button.dataset.buy);
-openCart();
-});
-});
+    container.innerHTML = cart.map(item => {
+      const product = products.find(p => p.id === item.id);
+      const price = product.price === null
+        ? t.askPrice
+        : money(product.price * item.quantity);
 
-setLang("ru");
-renderCart();
-Object.keys(products).forEach(id=>showPhoto(id,0));
+      return `
+        <div class="cart-item">
+          <div>
+            <strong>${product.names[language]}</strong>
+            <div style="color:#aaa;margin-top:5px">× ${item.quantity}</div>
+            <div style="color:#d6ad62;margin-top:5px">${price}</div>
+          </div>
+          <button class="remove-btn" onclick="removeFromCart('${item.id}')">Удалить</button>
+        </div>
+      `;
+    }).join("");
+
+    const result = calculateCart();
+
+    summary.innerHTML = `
+      <div class="cart-total">
+        ${t.total}: ${money(result.total)}
+      </div>
+      ${
+        result.discount
+          ? `<div class="discount-note">${t.discount}: −${money(result.discount)}</div>`
+          : result.count >= 3 && result.hasUnknownPrice
+            ? `<div class="discount-note">Скидка будет рассчитана после уточнения цен.</div>`
+            : ""
+      }
+      ${
+        result.discount
+          ? `<div class="cart-total">${money(result.total - result.discount)}</div>`
+          : ""
+      }
+    `;
+  }
+
+  function openCart() {
+    document.getElementById("overlay").classList.add("show");
+    renderCart();
+  }
+
+  function closeCart() {
+    document.getElementById("overlay").classList.remove("show");
+  }
+
+  function outsideClose(event) {
+    if (event.target.id === "overlay") closeCart();
+  }
+
+  function checkout() {
+    if (cart.length === 0) {
+      alert(translations[language].empty);
+      return;
+    }
+
+    const result = calculateCart();
+    const lines = cart.map(item => {
+      const product = products.find(p => p.id === item.id);
+      const price = product.price === null
+        ? "цена уточняется"
+        : money(product.price * item.quantity);
+
+      return `${product.names[language]} × ${item.quantity} — ${price}`;
+    });
+
+    let message = "Здравствуйте! Хочу заказать в HomeStyle:\n\n";
+    message += lines.join("\n");
+    message += `\n\nИтого по известным ценам: ${money(result.total)}`;
+
+    if (result.count >= 3 && !result.hasUnknownPrice) {
+      message += `\nСкидка: −${money(result.discount)}`;
+      message += `\nК оплате: ${money(result.total - result.discount)}`;
+    } else if (result.count >= 3) {
+      message += "\nСкидка 1 000 ₸ будет рассчитана после уточнения цен.";
+    }
+
+    message += "\n\nПодскажите, пожалуйста, условия доставки.";
+
+    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+  }
+
+  renderProducts();
+  renderCart();
 </script>
+
 </body>
 </html>
