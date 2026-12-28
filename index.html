@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -7,7 +6,6 @@
   <meta name="theme-color" content="#111111">
   <title>HomeStyle — уют начинается дома</title>
   <meta name="description" content="HomeStyle — полезные товары для дома, кухни и уюта с доставкой по Казахстану.">
-
   <style>
     :root {
       --bg: #101010;
@@ -17,18 +15,14 @@
       --muted: #aaa39a;
       --red: #ef5555;
     }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
       font-family: Arial, sans-serif;
     }
-
     button { font: inherit; cursor: pointer; }
-
     header {
       position: sticky;
       top: 0;
@@ -41,19 +35,16 @@
       justify-content: space-between;
       gap: 12px;
     }
-
     .logo {
       color: var(--gold);
       font-size: 25px;
       font-weight: 800;
       letter-spacing: 2px;
     }
-
     .languages {
       display: flex;
       gap: 5px;
     }
-
     .languages button {
       background: #252525;
       border: 1px solid #444;
@@ -61,34 +52,28 @@
       padding: 7px 9px;
       border-radius: 7px;
     }
-
     .languages button.active {
       color: var(--gold);
       border-color: var(--gold);
     }
-
     .hero {
       text-align: center;
       padding: 65px 20px 45px;
       background:
         radial-gradient(ellipse at top, #382b19 0%, #171411 40%, #101010 78%);
     }
-
     .hero h1 {
       font-size: clamp(34px, 7vw, 58px);
       margin: 0 0 16px;
       letter-spacing: 2px;
     }
-
     .hero h1 span { color: var(--gold); }
-
     .hero p {
       color: var(--muted);
       line-height: 1.7;
       max-width: 580px;
       margin: 0 auto 25px;
     }
-
     .hero-badge {
       display: inline-block;
       color: #17120b;
@@ -97,7 +82,6 @@
       border-radius: 30px;
       font-weight: bold;
     }
-
     .benefits {
       display: flex;
       justify-content: center;
@@ -107,25 +91,21 @@
       color: var(--muted);
       font-size: 13px;
     }
-
     .benefits span {
       border: 1px solid #35302a;
       border-radius: 30px;
       padding: 9px 13px;
     }
-
     main {
       max-width: 1200px;
       margin: auto;
       padding: 25px 16px 90px;
     }
-
     .section-title {
       color: var(--gold);
       font-size: 25px;
       margin: 40px 0 18px;
     }
-
     .category-title {
       font-size: 20px;
       margin: 30px 0 16px;
@@ -133,13 +113,11 @@
       border-left: 3px solid var(--gold);
       padding-left: 12px;
     }
-
     .products {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 18px;
     }
-
     .product {
       background: var(--panel);
       border: 1px solid #302b25;
@@ -147,12 +125,10 @@
       overflow: hidden;
       transition: transform .2s, border-color .2s;
     }
-
     .product:hover {
       transform: translateY(-4px);
       border-color: var(--gold);
     }
-
     .product img {
       display: block;
       width: 100%;
@@ -161,14 +137,11 @@
       background: #080808;
       padding: 12px;
     }
-
     .product-info { padding: 15px; }
-
     .product h3 {
       margin: 0 0 10px;
       font-size: 17px;
     }
-
     .tag {
       display: inline-block;
       background: #352919;
@@ -178,7 +151,6 @@
       border-radius: 20px;
       margin-bottom: 12px;
     }
-
     .prices {
       display: flex;
       align-items: center;
@@ -186,24 +158,20 @@
       gap: 9px;
       margin: 5px 0 14px;
     }
-
     .price {
       color: var(--gold);
       font-size: 20px;
       font-weight: bold;
     }
-
     .old-price {
       color: var(--red);
       text-decoration: line-through;
       font-size: 14px;
     }
-
     .unknown-price {
       color: var(--muted);
       font-size: 14px;
     }
-
     .add-btn {
       width: 100%;
       padding: 12px;
@@ -213,9 +181,7 @@
       background: var(--gold);
       font-weight: bold;
     }
-
     .add-btn:hover { background: #f0cb83; }
-
     .discount-box {
       margin-top: 35px;
       padding: 24px;
@@ -224,12 +190,10 @@
       border: 1px solid #72562d;
       border-radius: 15px;
     }
-
     .discount-box h2 {
       color: var(--gold);
       margin-top: 0;
     }
-
     .cart-button {
       position: fixed;
       bottom: 20px;
@@ -243,7 +207,6 @@
       font-weight: bold;
       box-shadow: 0 5px 25px #0009;
     }
-
     .cart-count {
       background: #17120b;
       color: var(--gold);
@@ -251,7 +214,6 @@
       border-radius: 20px;
       margin-left: 5px;
     }
-
     .overlay {
       display: none;
       position: fixed;
@@ -259,9 +221,7 @@
       z-index: 30;
       background: #000b;
     }
-
     .overlay.show { display: block; }
-
     .cart-panel {
       position: absolute;
       right: 0;
@@ -273,20 +233,17 @@
       background: #171717;
       border-left: 1px solid #493a25;
     }
-
     .cart-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
-
     .close-btn {
       background: transparent;
       color: white;
       border: 0;
       font-size: 27px;
     }
-
     .cart-item {
       display: flex;
       justify-content: space-between;
@@ -294,25 +251,21 @@
       padding: 13px 0;
       border-bottom: 1px solid #38332c;
     }
-
     .remove-btn {
       color: var(--red);
       background: transparent;
       border: 0;
     }
-
     .cart-total {
       font-size: 20px;
       color: var(--gold);
       font-weight: bold;
       margin: 20px 0;
     }
-
     .discount-note {
       color: #9cce9c;
       font-size: 14px;
     }
-
     .checkout {
       width: 100%;
       padding: 15px;
@@ -322,13 +275,11 @@
       color: #071b0d;
       font-weight: bold;
     }
-
     .empty {
       color: var(--muted);
       text-align: center;
       padding: 35px 0;
     }
-
     footer {
       padding: 35px 15px;
       text-align: center;
@@ -336,7 +287,6 @@
       border-top: 1px solid #302820;
       line-height: 1.8;
     }
-
     @media (max-width: 480px) {
       header { padding: 13px 12px; }
       .logo { font-size: 20px; }
@@ -351,9 +301,7 @@
     }
   </style>
 </head>
-
 <body>
-
 <header>
   <div class="logo">HomeStyle</div>
   <div class="languages">
@@ -362,7 +310,6 @@
     <button onclick="setLanguage('en',this)">EN</button>
   </div>
 </header>
-
 <section class="hero">
   <h1 id="heroTitle">Уют начинается <span>дома</span></h1>
   <p id="heroText">
@@ -373,25 +320,19 @@
     Скидка 1 000 ₸ при покупке от 3 товаров!
   </div>
 </section>
-
 <div class="benefits">
   <span id="benefit1">🚚 Доставка по Казахстану</span>
   <span id="benefit2">💬 Заказ через WhatsApp</span>
   <span id="benefit3">✨ Товары для каждого дня</span>
 </div>
-
 <main>
   <h2 class="section-title" id="catalogTitle">Наш каталог</h2>
-
   <h3 class="category-title" id="clothesTitle">👕 Для одежды</h3>
   <div class="products" id="clothesProducts"></div>
-
   <h3 class="category-title" id="kitchenTitle">🍽 Для кухни</h3>
   <div class="products" id="kitchenProducts"></div>
-
   <h3 class="category-title" id="homeTitle">💡 Для уюта и личного использования</h3>
   <div class="products" id="homeProducts"></div>
-
   <div class="discount-box">
     <h2 id="discountTitle">🎁 Специальное предложение</h2>
     <p id="discountText">
@@ -399,42 +340,35 @@
     </p>
   </div>
 </main>
-
 <button class="cart-button" onclick="openCart()">
   🛒 <span id="cartButtonText">Корзина</span>
   <span class="cart-count" id="cartCount">0</span>
 </button>
-
 <div class="overlay" id="overlay" onclick="outsideClose(event)">
   <div class="cart-panel">
     <div class="cart-header">
       <h2 id="cartTitle">Твоя корзина</h2>
       <button class="close-btn" onclick="closeCart()">×</button>
     </div>
-
     <div id="cartItems"></div>
     <div id="cartSummary"></div>
-
     <button class="checkout" onclick="checkout()" id="checkoutButton">
       Заказать через WhatsApp
     </button>
   </div>
 </div>
-
 <footer>
   <strong style="color:#d6ad62">HomeStyle</strong>
   <div id="footerText">Уют начинается дома.</div>
   <div>© 2026 HomeStyle</div>
 </footer>
-
 <script>
   const WHATSAPP_NUMBER = "77005551221";
-
   const products = [
     {
       id: "roller",
       category: "clothes",
-      image: "assets/roller.webp",
+      image: "assets/roller.PNG",
       price: 2999,
       oldPrice: 4999,
       tag: "Подарок: 3 блока",
@@ -460,7 +394,7 @@
     {
       id: "brush",
       category: "kitchen",
-      image: "assets/dish-cleaning-brush.webp",
+      image: "assets/dish-cleaning-brush.PNG",
       price: null,
       oldPrice: null,
       tag: "Для кухни",
@@ -473,7 +407,7 @@
     {
       id: "desk",
       category: "home",
-      image: "assets/desk-lamp.png",
+      image: "assets/desk-lamp.PNG",
       price: 6999,
       oldPrice: 8999,
       tag: "Для учёбы и работы",
@@ -486,7 +420,7 @@
     {
       id: "carousel",
       category: "home",
-      image: "assets/carousel-lamp.webp",
+      image: "assets/Carousel-lamp.PNG",
       price: null,
       oldPrice: null,
       tag: "Атмосфера дома",
@@ -525,7 +459,7 @@
     {
       id: "eiffel",
       category: "home",
-      image: "assets/eiffel-lamp.webp",
+      image: "assets/Eiffel-lamp.PNG",
       price: 5999,
       oldPrice: 7999,
       tag: "Хит продаж",
@@ -536,7 +470,6 @@
       }
     }
   ];
-
   const translations = {
     ru: {
       heroTitle: 'Уют начинается <span>дома</span>',
@@ -611,46 +544,36 @@
       askPrice: "Price on request"
     }
   };
-
   let language = "ru";
   let cart = [];
-
   function money(value) {
     return value.toLocaleString("ru-RU") + " ₸";
   }
-
   function setLanguage(lang, button) {
     language = lang;
     document.querySelectorAll(".languages button").forEach(b => b.classList.remove("active"));
     button.classList.add("active");
-
     const t = translations[lang];
-
     Object.keys(t).forEach(key => {
       const element = document.getElementById(key);
       if (element) element.innerHTML = t[key];
     });
-
     renderProducts();
     renderCart();
   }
-
   function renderProducts() {
     ["clothes", "kitchen", "home"].forEach(category => {
       const container = document.getElementById(category + "Products");
       container.innerHTML = "";
-
       products.filter(p => p.category === category).forEach(product => {
         const card = document.createElement("article");
         card.className = "product";
-
         const priceHTML = product.price !== null
           ? `<div class="prices">
                <span class="price">${money(product.price)}</span>
                <span class="old-price">${money(product.oldPrice)}</span>
              </div>`
           : `<div class="prices"><span class="unknown-price">${translations[language].askPrice}</span></div>`;
-
         card.innerHTML = `
           <img src="${product.image}" alt="${product.names[language]}"
                loading="lazy"
@@ -664,72 +587,57 @@
             </button>
           </div>
         `;
-
         container.appendChild(card);
       });
     });
   }
-
   function addToCart(id) {
     const product = products.find(p => p.id === id);
     const existing = cart.find(item => item.id === id);
-
     if (existing) {
       existing.quantity++;
     } else {
       cart.push({ id, quantity: 1 });
     }
-
     renderCart();
   }
-
   function removeFromCart(id) {
     cart = cart.filter(item => item.id !== id);
     renderCart();
   }
-
   function calculateCart() {
     let total = 0;
     let hasUnknownPrice = false;
     let count = 0;
-
     cart.forEach(item => {
       const product = products.find(p => p.id === item.id);
       count += item.quantity;
-
       if (product.price === null) {
         hasUnknownPrice = true;
       } else {
         total += product.price * item.quantity;
       }
     });
-
     const discount = count >= 3 && !hasUnknownPrice ? 1000 : 0;
-
     return { total, discount, count, hasUnknownPrice };
   }
-
   function renderCart() {
     const container = document.getElementById("cartItems");
     const summary = document.getElementById("cartSummary");
     const countElement = document.getElementById("cartCount");
     const t = translations[language];
-
     const count = cart.reduce((sum, item) => sum + item.quantity, 0);
     countElement.textContent = count;
-
     if (cart.length === 0) {
       container.innerHTML = `<div class="empty">${t.empty}</div>`;
       summary.innerHTML = "";
       return;
     }
-
     container.innerHTML = cart.map(item => {
       const product = products.find(p => p.id === item.id);
       const price = product.price === null
         ? t.askPrice
         : money(product.price * item.quantity);
-
       return `
         <div class="cart-item">
           <div>
@@ -741,9 +649,7 @@
         </div>
       `;
     }).join("");
-
     const result = calculateCart();
-
     summary.innerHTML = `
       <div class="cart-total">
         ${t.total}: ${money(result.total)}
@@ -762,56 +668,44 @@
       }
     `;
   }
-
   function openCart() {
     document.getElementById("overlay").classList.add("show");
     renderCart();
   }
-
   function closeCart() {
     document.getElementById("overlay").classList.remove("show");
   }
-
   function outsideClose(event) {
     if (event.target.id === "overlay") closeCart();
   }
-
   function checkout() {
     if (cart.length === 0) {
       alert(translations[language].empty);
       return;
     }
-
     const result = calculateCart();
     const lines = cart.map(item => {
       const product = products.find(p => p.id === item.id);
       const price = product.price === null
         ? "цена уточняется"
         : money(product.price * item.quantity);
-
       return `${product.names[language]} × ${item.quantity} — ${price}`;
     });
-
     let message = "Здравствуйте! Хочу заказать в HomeStyle:\n\n";
     message += lines.join("\n");
     message += `\n\nИтого по известным ценам: ${money(result.total)}`;
-
     if (result.count >= 3 && !result.hasUnknownPrice) {
       message += `\nСкидка: −${money(result.discount)}`;
       message += `\nК оплате: ${money(result.total - result.discount)}`;
     } else if (result.count >= 3) {
       message += "\nСкидка 1 000 ₸ будет рассчитана после уточнения цен.";
     }
-
     message += "\n\nПодскажите, пожалуйста, условия доставки.";
-
     const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
     window.open(url, "_blank");
   }
-
   renderProducts();
   renderCart();
 </script>
-
 </body>
 </html>
