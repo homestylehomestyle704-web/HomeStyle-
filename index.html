@@ -109,11 +109,33 @@ button{cursor:pointer}
   border-radius:14px;
 }
 .promo-icon{font-size:25px}
+.promo-content{flex:1;min-width:0}
 .promo strong{display:block;color:var(--burgundy);font-size:17px}
 .promo p{margin:3px 0 0;color:var(--muted);font-size:12px}
 .promo-side{
   margin-left:auto;color:var(--teal-dark);
   font-size:12px;font-weight:700;text-align:right;
+}
+.discount-counter{
+  margin-top:9px;
+  color:var(--teal-dark);
+  font-size:12px;
+  font-weight:750;
+}
+.progress-track{
+  height:7px;
+  width:100%;
+  margin-top:7px;
+  background:#DCECE9;
+  border-radius:20px;
+  overflow:hidden;
+}
+.progress-fill{
+  width:0%;
+  height:100%;
+  background:var(--teal-dark);
+  border-radius:20px;
+  transition:width .3s ease;
 }
 
 main{max-width:1250px;margin:auto;padding:28px 20px}
@@ -292,6 +314,7 @@ footer{
   .promo strong{font-size:16px}
   .promo p{font-size:11px}
   .promo-side{font-size:10px}
+  .discount-counter{font-size:11px}
   main{padding:23px 12px}
   .category-section{margin:19px 0 23px}
   .category-title{font-size:19px}
@@ -348,9 +371,15 @@ footer{
 
 <div class="promo">
   <span class="promo-icon">🎁</span>
-  <div>
+  <div class="promo-content">
     <strong data-t="promoTitle">Скидка 1 000 ₸</strong>
     <p data-t="promoText">при покупке от 3 товаров</p>
+    <div class="discount-counter" id="discountCounter">
+      Добавьте ещё 3 товара, чтобы получить скидку!
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="discountProgress"></div>
+    </div>
   </div>
   <span class="promo-side" data-t="promoSide">Больше товаров — больше выгоды</span>
 </div>
@@ -432,25 +461,25 @@ const phone="77005551221";
 
 const products=[
 {
- id:"roller",price:2999,image:"roller.PNG",
+ id:"roller",price:3999,image:"roller.PNG",
  tag:{ru:"Для одежды",kk:"Киімге",en:"Clothing care"},
  name:{ru:"Ролик для чистки одежды",kk:"Киім тазалайтын ролик",en:"Lint roller"},
  desc:{ru:"Быстро помогает убрать ворс и пыль с одежды.",kk:"Киімдегі түк пен шаңды тез тазалайды.",en:"Quickly removes lint and dust from clothes."}
 },
 {
- id:"wrap",price:4999,image:"food-wrap-cutter.jpg",
+ id:"wrap",price:3999,image:"food-wrap-cutter.jpg",
  tag:{ru:"Для кухни",kk:"Асүйге",en:"For the kitchen"},
  name:{ru:"Диспенсер для пищевой плёнки",kk:"Тағам пленкасына арналған диспенсер",en:"Food wrap cutter"},
  desc:{ru:"Удобное хранение и аккуратное отрезание плёнки.",kk:"Пленканы ыңғайлы сақтап, кесуге көмектеседі.",en:"Convenient storage and cutting for food wrap."}
 },
 {
- id:"ferris",price:4999,image:"ferris-wheel-lamp.jpg",
+ id:"ferris",price:3999,image:"ferris-wheel-lamp.jpg",
  tag:{ru:"Декоративный свет",kk:"Сәндік жарық",en:"Decor lighting"},
  name:{ru:"Ночник «Колесо обозрения»",kk:"«Айналма дөңгелек» түнгі шамы",en:"Ferris wheel night light"},
  desc:{ru:"Оригинальный ночник для уютной атмосферы.",kk:"Жайлы атмосфераға арналған ерекше шам.",en:"A unique night light for a cozy atmosphere."}
 },
 {
- id:"love",price:4999,image:"love-heart-lamp.jpg",
+ id:"love",price:3999,image:"love-heart-lamp.jpg",
  tag:{ru:"Подарок",kk:"Сыйлық",en:"Gift idea"},
  name:{ru:"Ночник в форме сердца",kk:"Жүрек пішінді түнгі шам",en:"Heart-shaped night light"},
  desc:{ru:"Мягкое освещение и приятный декор для комнаты.",kk:"Бөлмеге жұмсақ жарық пен әдемі сән береді.",en:"Soft lighting and lovely room decor."}
@@ -462,19 +491,19 @@ const products=[
  desc:{ru:"Помогает очищать тарелки и кухонную посуду.",kk:"Тәрелкелер мен асүй ыдыстарын тазалауға көмектеседі.",en:"Helps clean plates and kitchenware."}
 },
 {
- id:"carousel",price:4999,image:"Carousel-lamp.PNG",
+ id:"carousel",price:3999,image:"Carousel-lamp.PNG",
  tag:{ru:"Декоративный свет",kk:"Сәндік жарық",en:"Decor lighting"},
  name:{ru:"3D-ночник «Карусель»",kk:"«Карусель» 3D шамы",en:"Carousel 3D night light"},
  desc:{ru:"Необычный светильник с тёплым свечением.",kk:"Жылы жарығы бар ерекше шам.",en:"A distinctive lamp with a warm glow."}
 },
 {
- id:"desk",price:5999,image:"desk-lamp.PNG",
+ id:"desk",price:4999,image:"desk-lamp.PNG",
  tag:{ru:"Для учёбы и работы",kk:"Оқу мен жұмысқа",en:"For work & study"},
  name:{ru:"Настольная LED-лампа",kk:"Үстелге арналған LED шам",en:"LED desk lamp"},
  desc:{ru:"Удобное освещение для рабочего стола и чтения.",kk:"Жұмыс үстелі мен кітап оқуға арналған жарық.",en:"Convenient lighting for your desk and reading."}
 },
 {
- id:"eiffel",price:4999,image:"Eiffel-lamp.PNG",
+ id:"eiffel",price:3999,image:"Eiffel-lamp.PNG",
  tag:{ru:"Хит продаж",kk:"Хит тауар",en:"Bestseller"},
  name:{ru:"Эйфелева башня — ночник",kk:"Эйфель мұнарасы — түнгі шам",en:"Eiffel Tower night light"},
  desc:{ru:"Атмосферный тёплый свет и стильный акцент для комнаты.",kk:"Бөлмеге жылы жарық пен ерекше сән береді.",en:"Warm ambient light and a stylish accent for your room."}
@@ -487,6 +516,9 @@ catClothes:"Для одежды",catKitchen:"Для кухни",
 catPersonal:"Для личного использования и уюта",
 promoTitle:"Скидка 1 000 ₸",promoText:"при покупке от 3 товаров",
 promoSide:"Больше товаров — больше выгоды",discount:"Скидка за 3 товара",
+counterMore:"Добавьте ещё {n} {word}, чтобы получить скидку!",
+counterOne:"товар",counterMany:"товара",
+counterDone:"🎉 Отлично! Скидка 1 000 ₸ активирована!",
 cart:"Корзина",eyebrow:"Маленькие детали — большой уют",
 heroTitle:"Уют начинается<br>с HomeStyle",
 heroText:"Практичные и красивые товары для дома, которые делают каждый день комфортнее.",
@@ -511,6 +543,9 @@ catClothes:"Киімге арналған",catKitchen:"Асүйге арналғ
 catPersonal:"Жеке пайдалануға және жайлылыққа",
 promoTitle:"1 000 ₸ жеңілдік",promoText:"3 тауар сатып алғанда",
 promoSide:"Көбірек тауар — көбірек пайда",discount:"3 тауарға жеңілдік",
+counterMore:"Жеңілдік алу үшін тағы {n} тауар қосыңыз!",
+counterOne:"тауар",counterMany:"тауар",
+counterDone:"🎉 Керемет! 1 000 ₸ жеңілдік қосылды!",
 cart:"Себет",eyebrow:"Кішкентай бөлшектер — үлкен жайлылық",
 heroTitle:"Жайлылық<br>HomeStyle-тан басталады",
 heroText:"Күнделікті өмірді жайлы ететін үйге арналған әдемі әрі пайдалы тауарлар.",
@@ -536,6 +571,9 @@ catClothes:"Clothing care",catKitchen:"For the kitchen",
 catPersonal:"Personal use & comfort",
 promoTitle:"1,000 ₸ discount",promoText:"when you buy 3 or more items",
 promoSide:"More items — more savings",discount:"3-item discount",
+counterMore:"Add {n} more {word} to get the discount!",
+counterOne:"item",counterMany:"items",
+counterDone:"🎉 Great! Your 1,000 ₸ discount is active!",
 cart:"Cart",eyebrow:"Small details — a cozier home",
 heroTitle:"Comfort starts<br>with HomeStyle",
 heroText:"Practical, beautiful home essentials that make everyday life more comfortable.",
@@ -562,6 +600,29 @@ let lang="ru";
 let cart={};
 
 const money=n=>n.toLocaleString("ru-RU")+" ₸";
+
+function updateDiscountCounter(){
+  const count=itemCount();
+  const remaining=Math.max(0,3-count);
+  const progress=document.getElementById("discountProgress");
+  const counter=document.getElementById("discountCounter");
+
+  if(!progress||!counter)return;
+
+  progress.style.width=Math.min(100,count/3*100)+"%";
+
+  if(remaining===0){
+    counter.textContent=dict[lang].counterDone;
+  }else{
+    const word=lang==="ru"
+      ?(remaining===1?dict[lang].counterOne:dict[lang].counterMany)
+      :(lang==="en"&&remaining!==1?dict[lang].counterMany:dict[lang].counterOne);
+
+    counter.textContent=dict[lang].counterMore
+      .replace("{n}",remaining)
+      .replace("{word}",word);
+  }
+}
 
 function renderProducts(){
   const card=p=>`
@@ -621,6 +682,7 @@ function setLang(l){
   });
   renderProducts();
   renderCart();
+  updateDiscountCounter();
 }
 
 document.querySelectorAll("[data-lang]").forEach(b=>{
@@ -655,6 +717,8 @@ function total(){
 
 function renderCart(){
   document.getElementById("cartCount").textContent=itemCount();
+  updateDiscountCounter();
+
   const entries=Object.entries(cart);
   const box=document.getElementById("cartItems");
 
